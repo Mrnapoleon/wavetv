@@ -1,0 +1,1035 @@
+#EXTM3U url-tvg="https://github.com/ferteque/Curated-M3U-Repository/raw/refs/heads/main/epg6.xml.gz"
+#EXTINF:-1 tvg-id="knsd.us" tvg-name="NBC 7 (KNSD) San Diego HD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/us-local/nbc-7-knsd-us.png?raw=true" group-title="US Locals",NBC 7 (KNSD) San Diego HD
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1820261.ts
+#EXTINF:-1 tvg-id="knsd.us" tvg-name="NBC 39 (KNSD) San Diego (Backup)" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/us-local/nbc-7-knsd-us.png?raw=true" group-title="US Locals",NBC 39 (KNSD) San Diego (Backup)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1820008.ts
+#EXTINF:-1 tvg-id="kfmb.us" tvg-name="CBS 8 (KFMB) San Diego HD" tvg-logo="https://logo.m3uassets.com/cbs8kfmb.png" group-title="US Locals",CBS 8 (KFMB) San Diego HD
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429953.ts
+#EXTINF:-1 tvg-id="kgtv.us" tvg-name="ABC 10 (KGTV) San Diego HD" tvg-logo="https://logo.m3uassets.com/sandiegoabc10.png" group-title="US Locals",ABC 10 (KGTV) San Diego HD
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/430327.ts
+#EXTINF:-1 tvg-id="kswbdt.us" tvg-name="FOX 5 (KSWB) San Diego HD" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/KSWB-TV.png?raw=true" group-title="US Locals",FOX 5 (KSWB) San Diego HD
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429334.ts
+#EXTINF:-1 tvg-id="kpbsdt.us" tvg-name="PBS 15 (KPBS) San Diego HD" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Flocalpublic-image.org%2Fi%2Fformat%3Dwebp%2Cheight%3D750%2Fbaacff44-bbb3-4205-008e-e70d21b23d00&f=1&nofb=1&ipt=c036978267acc7abaf6b4e2eaa101b0089ed40c76a40b3048103f98a55439618" group-title="US Locals",PBS 15 (KPBS) San Diego HD
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/324942.ts
+#EXTINF:-1 tvg-id="abcsandiego.us" tvg-name="ABC 10 San Diego News (KGTV)" tvg-logo="https://logo.m3uassets.com/sandiegoabc10.png" group-title="US Locals",ABC 10 San Diego News (KGTV)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1537031.ts
+#EXTINF:-1 tvg-id="nbcsandiego.us" tvg-name="NBC 7 San Diego News (KNSD)" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/us-local/nbc-7-knsd-us.png?raw=true" group-title="US Locals",NBC 7 San Diego News (KNSD)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1536572.ts
+#EXTINF:-1 tvg-id="kntv.us" tvg-name="San Francisco, Ca Kntv Nbc 11 A3 Hd San Francisco ᶜᶦᵗʸ ᴿᴬᵂ" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/KNTV.png?raw=true" group-title="US Locals",NBC 11 (KNTV) San Francisco HD
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2162209.ts
+#EXTINF:-1 tvg-id="kpix.us" tvg-name="San Francisco, Ca Kpix Cbs 5 A3 Hd San Francisco ᶜᶦᵗʸ ᴿᴬᵂ" tvg-logo="https://logo.m3uassets.com/cbs5kpho.png" group-title="US Locals",CBS 5 (KPIX) San Francisco HD
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2162208.ts
+#EXTINF:-1 tvg-id="kgo.us" tvg-name="San Francisco, Ca Kgo Abc 7 A3 Hd San Francisco ᶜᶦᵗʸ ᴿᴬᵂ" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/ABC/ABC%207%20-%20KGO.png?raw=true" group-title="US Locals",ABC 7 (KGO) San Francisco HD
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2162210.ts
+#EXTINF:-1 tvg-id="ktvu.us" tvg-name="San Francisco, Ca Ktvu Fox 2 A3 Hd San Francisco ᶜᶦᵗʸ ᴿᴬᵂ" tvg-logo="https://logo.m3uassets.com/fox.png" group-title="US Locals",FOX 2 (KTVU) San Francisco HD
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2162205.ts
+#EXTINF:-1 tvg-id="kqed.us" tvg-name="San Francisco, Ca Kqed Pbs 9 A3 Hd San Francisco ᶜᶦᵗʸ ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="US Locals",PBS 9 (KQED) San Francisco HD
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2162207.ts
+#EXTINF:-1 tvg-id="espn.us" tvg-name="ESPN" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/ESPN%20HD.png?raw=true" group-title="US Sports",ESPN
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325020.ts
+#EXTINF:-1 tvg-id="espn.us" tvg-name="ESPN (Backup)" tvg-logo="https://logo.m3uassets.com/espn.png" group-title="US Sports",ESPN (Backup)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/605011.ts
+#EXTINF:-1 tvg-id="espn2.us" tvg-name="ESPN 2" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/ESPN%202%20HD.png?raw=true" group-title="US Sports",ESPN 2
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325021.ts
+#EXTINF:-1 tvg-id="espn2.us" tvg-name="ESPN 2 (Backup)" tvg-logo="https://logo.m3uassets.com/espn2.png" group-title="US Sports",ESPN 2 (Backup)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2163093.ts
+#EXTINF:-1 tvg-id="espnnews.us" tvg-name="ESPN News" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/ESPN%20News%20HD.png?raw=true" group-title="US Sports",ESPN News
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325019.ts
+#EXTINF:-1 tvg-id="espnu.us" tvg-name="ESPN U" tvg-logo="https://logo.m3uassets.com/espnu.png" group-title="US Sports",ESPN U
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/437219.ts
+#EXTINF:-1 tvg-id="espn8theocho.us" tvg-name="ESPN 8 The Ocho" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/ESPN%208%20The%20Ocho.png?raw=true" group-title="US Sports",ESPN 8 The Ocho
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1536816.ts
+#EXTINF:-1 tvg-id="nflnetwork.us" tvg-name="NFL Network" tvg-logo="https://logo.m3uassets.com/nflnetwork.png" group-title="US Sports",NFL Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/395713.ts
+#EXTINF:-1 tvg-id="nflchannel.us" tvg-name="NFL Channel" tvg-logo="https://logo.m3uassets.com/nflchannel.png" group-title="US Sports",NFL Channel
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1548314.ts
+#EXTINF:-1 tvg-id="nflredzone.us" tvg-name="NFL Redzone" tvg-logo="https://logo.m3uassets.com/nflredzone.png" group-title="US Sports",NFL Redzone
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1031379.ts
+#EXTINF:-1 tvg-id="NFLRedZone.us" tvg-name="NFL Redzone [Backup]" tvg-logo="https://logo.m3uassets.com/nflredzone.png" group-title="US Sports",NFL Redzone [Backup]
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2162814.ts
+#EXTINF:-1 tvg-id="mlbnetwork.us" tvg-name="MLB Network" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Network%20HD.png?raw=true" group-title="US Sports",MLB Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904230.ts
+#EXTINF:-1 tvg-id="mlbstrikezone.us" tvg-name="MLB Strike Zone" tvg-logo="https://logo.m3uassets.com/mlbnetworkstrikezone.png" group-title="US Sports",MLB Strike Zone
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325049.ts
+#EXTINF:-1 tvg-id="nhlnetwork.us" tvg-name="NHL Network" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Network%20HD.png?raw=true" group-title="US Sports",NHL Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604331.ts
+#EXTINF:-1 tvg-id="nbatv.us" tvg-name="NBA TV" tvg-logo="https://logo.m3uassets.com/canbatv.png" group-title="US Sports",NBA TV
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/607602.ts
+#EXTINF:-1 tvg-id="400000116" tvg-name="NBA Channel" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fpngimg.com%2Fuploads%2Fnba%2Fnba_PNG15.png&f=1&nofb=1&ipt=1f366d2ade09a4acda4823553d07555f461c8c906f53a5907668950f8ab829fb" group-title="US Sports",NBA Channel
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1536582.ts
+#EXTINF:-1 tvg-id="foxsports1.us" tvg-name="FS1" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Fox%20Sports%201.png?raw=true" group-title="US Sports",FS1
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325017.ts
+#EXTINF:-1 tvg-id="foxsports2.us" tvg-name="FS2" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Fox%20Sports%202.png?raw=true" group-title="US Sports",FS2
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429589.ts
+#EXTINF:-1 tvg-id="secnetwork.us" tvg-name="SEC Network" tvg-logo="https://logo.m3uassets.com/secnetwork.png" group-title="US Sports",SEC Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/549252.ts
+#EXTINF:-1 tvg-id="accnetwork.us" tvg-name="ACC Network" tvg-logo="https://logo.m3uassets.com/accnetwork.png" group-title="US Sports",ACC Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325834.ts
+#EXTINF:-1 tvg-id="bigtennetwork.us" tvg-name="Big Ten Network" tvg-logo="https://logo.m3uassets.com/bigtennetwork.png" group-title="US Sports",Big Ten Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325024.ts
+#EXTINF:-1 tvg-id="big12studios.us" tvg-name="Big 12 Studios" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2F1000logos.net%2Fwp-content%2Fuploads%2F2021%2F06%2FBig-12-Conference-logo.png&f=1&nofb=1&ipt=6c55d84b001c0c56d32496121af3759dafe5fd315f46af7629e3cb28d1a3a72a" group-title="US Sports",Big 12 Studios
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1548404.ts
+#EXTINF:-1 tvg-id="foxdeportesespanol.us" tvg-name="FOX Deportes" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Fox%20Deportes.png?raw=true" group-title="US Sports",FOX Deportes
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429584.ts
+#EXTINF:-1 tvg-id="cbssportsnetwork.us" tvg-name="CBS Sports Network" tvg-logo="https://logo.m3uassets.com/cbssportsnetwork.png" group-title="US Sports",CBS Sports Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429939.ts
+#EXTINF:-1 tvg-id="nbcsportsnow.us" tvg-name="NBC Sports Now" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBCSN%20HD.png?raw=true" group-title="US Sports",NBC Sports Now
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1819948.ts
+#EXTINF:-1 tvg-id="nbcsportsbayarea.us" tvg-name="NBC Sports Bay Area" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBC%20Sports%20Bay%20Area.png?raw=true" group-title="US Sports",NBC Sports Bay Area
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1820218.ts
+#EXTINF:-1 tvg-id="nbcsportsboston.us" tvg-name="NBC Sports Boston" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBC%20Sports%20Boston.png?raw=true" group-title="US Sports",NBC Sports Boston
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1820217.ts
+#EXTINF:-1 tvg-id="nbcsportscalifornia.us" tvg-name="NBC Sports California" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBC%20Sports%20California.png?raw=true" group-title="US Sports",NBC Sports California
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1820197.ts
+#EXTINF:-1 tvg-id="nbcsportsphiladelphia.us" tvg-name="NBC Sports Philidelphia" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBC%20Sports%20Philadelphia.png?raw=true" group-title="US Sports",NBC Sports Philidelphia
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1820196.ts
+#EXTINF:-1 tvg-id="tnt.us" tvg-name="TNT" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/TNT%20HD.png?raw=true" group-title="US Sports",TNT
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325799.ts
+#EXTINF:-1 tvg-id="trutv.us" tvg-name="TruTV" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/TruTV%20HD.png?raw=true" group-title="US Sports",TruTV
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325798.ts
+#EXTINF:-1 tvg-id="tbs.us" tvg-name="TBS" tvg-logo="https://logo.m3uassets.com/tbs.png" group-title="US Sports",TBS
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325803.ts
+#EXTINF:-1 tvg-id="tbswest.us" tvg-name="TBS (West)" tvg-logo="https://logo.m3uassets.com/tbs.png" group-title="US Sports",TBS (West)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325943.ts
+#EXTINF:-1 tvg-id="usanetwork.us" tvg-name="USA Network" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/USA%20Network%20HD.png?raw=true" group-title="US Sports",USA Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325924.ts
+#EXTINF:-1 tvg-id="sportsnetpittsburgh.us" tvg-name="Sportsnet Pittsburgh" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Sportsnet%20Pittsburgh.png?raw=true" group-title="US Sports",Sportsnet Pittsburgh
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325068.ts
+#EXTINF:-1 tvg-id="spectrumsportsnetlakers.us" tvg-name="Sportsnet LA Lakers" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Sportsnet%20Lakers.png?raw=true" group-title="US Sports",Sportsnet LA Lakers
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325051.ts
+#EXTINF:-1 tvg-id="sportsnetladodgers.us" tvg-name="Sportsnet LA Dodgers" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Sportsnet%20Dodgers.png?raw=true" group-title="US Sports",Sportsnet LA Dodgers
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325052.ts
+#EXTINF:-1 tvg-id="sportsnetnewyork.us" tvg-name="Sportsnet New York" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Sportsnet%20New%20York.png?raw=true" group-title="US Sports",Sportsnet New York
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325034.ts
+#EXTINF:-1 tvg-id="foxsoccerplus.us" tvg-name="Fox Soccer Plus" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Fox%20Soccer%20Plus%20HD.png?raw=true" group-title="US Sports",Fox Soccer Plus
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429583.ts
+#EXTINF:-1 tvg-id="fubosportsnetwork.us" tvg-name="Fubo Sports Network" tvg-logo="https://logo.m3uassets.com/fubosportsnetwork.png" group-title="US Sports",Fubo Sports Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325046.ts
+#EXTINF:-1 tvg-id="UFC24_7.us" tvg-name="UFC Network 24/7" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/UFC%20Network.png?raw=true" group-title="US Sports",UFC Network 24/7
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325059.ts
+#EXTINF:-1 tvg-id="spectrumxcastmultiview.us" tvg-name="Spectrum Sports XCast Multiview" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Spectrum%20XCast.png?raw=true" group-title="US Sports",Spectrum Sports XCast Multiview
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/926264.ts
+#EXTINF:-1 tvg-id="spectrumxcast.us" tvg-name="Spectrum Sports XCast" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Spectrum%20XCast.png?raw=true" group-title="US Sports",Spectrum Sports XCast
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/926262.ts
+#EXTINF:-1 tvg-id="spectrumxcast2.us" tvg-name="Spectrum Sports XCast 2" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Spectrum%20XCast.png?raw=true" group-title="US Sports",Spectrum Sports XCast 2
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/926263.ts
+#EXTINF:-1 tvg-id="spectrumsportshawaii.us" tvg-name="Spectrum Sports Encore" tvg-logo="https://logo.m3uassets.com/spectrumsports.png" group-title="US Sports",Spectrum Sports Encore
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/926257.ts
+#EXTINF:-1 tvg-id="nesn.us" tvg-name="NESN Boston" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NESN.png?raw=true" group-title="US Sports",NESN Boston
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/828142.ts
+#EXTINF:-1 tvg-id="chicagosportsnetwork.us" tvg-name="Chicago Sports Network" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Chicago%20Sports%20Network.png?raw=true" group-title="US Sports",Chicago Sports Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/324936.ts
+#EXTINF:-1 tvg-id="chicagosportsnetworkplus.us" tvg-name="Chicago Sports Network Plus" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Chicago%20Sports%20Network%20Plus.png?raw=true" group-title="US Sports",Chicago Sports Network Plus
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325064.ts
+#EXTINF:-1 tvg-id="altitudesports.us" tvg-name="Altitude Sports" tvg-logo="https://logo.m3uassets.com/altitudesports.png" group-title="US Sports",Altitude Sports
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325085.ts
+#EXTINF:-1 tvg-id="altitudesports2.us" tvg-name="Altitude Sports 2" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Altitude%202.png?raw=true" group-title="US Sports",Altitude Sports 2
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1824605.ts
+#EXTINF:-1 tvg-id="afnsp.us" tvg-name="AFN Sports" tvg-logo="https://logo.m3uassets.com/afnsports.png" group-title="US Sports",AFN Sports
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/576996.ts
+#EXTINF:-1 tvg-id="cbssportsgolazonetwork.us" tvg-name="CBS Sports Golazo Network" tvg-logo="https://logo.m3uassets.com/cbssportsgolazonetwork.png" group-title="US Sports",CBS Sports Golazo Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/648290.ts
+#EXTINF:-1 tvg-id="yesnetwork.us" tvg-name="YES Network" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/YES%20HD.png?raw=true" group-title="US Sports",YES Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325036.ts
+#EXTINF:-1 tvg-id="msg.us" tvg-name="MSG" tvg-logo="https://logo.m3uassets.com/msg.png" group-title="US Sports",MSG
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325888.ts
+#EXTINF:-1 tvg-id="msgsportsnet.us" tvg-name="MSG Sportszone" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic-us-east-2-fastly-a.www.philo.com%2Fimages%2Fchannel_logos%2FMSGZONE%2Flarge_dark.png%3Fauto%3Dwebp%26ver%3D1&f=1&nofb=1&ipt=1a07388f597aef6bd69e55266535ce3eba9eda8c1bfecb80d6467810e2f44941" group-title="US Sports",MSG Sportszone
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1536599.ts
+#EXTINF:-1 tvg-id="monumentalsportsnetwork.us" tvg-name="Monumental Sports Network" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.pngkit.com%2Fpng%2Ffull%2F140-1403258_washington-capitals-logo-png.png&f=1&nofb=1&ipt=c0d755990561523c3a36503508783f2b36ce91045c19cf2bfab667aa80652b2f" group-title="US Sports",Monumental Sports Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/324969.ts
+#EXTINF:-1 tvg-id="marqueesportsnetwork.us" tvg-name="Marquee Sports Network" tvg-logo="https://logo.m3uassets.com/marqueesportsnetwork.png" group-title="US Sports",Marquee Sports Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325071.ts
+#EXTINF:-1 tvg-id="spacecityhomenetwork.us" tvg-name="Space City Home Network" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/ad/Space_City_Home_Network_Logo.png" group-title="US Sports",Space City Home Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325045.ts
+#EXTINF:-1 tvg-id="masn.us" tvg-name="MASN Sports" tvg-logo="https://logo.m3uassets.com/masn.png" group-title="US Sports",MASN Sports
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/751663.ts
+#EXTINF:-1 tvg-id="400000121" tvg-name="Nascar" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.pngall.com%2Fwp-content%2Fuploads%2F13%2FNascar-Logo-PNG-Photos.png&f=1&nofb=1&ipt=7d7d6ccfb4787b01aee94af96eae66fff116a72228423034e6128f37bdf9c2bf" group-title="US Sports",Nascar
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1536588.ts
+#EXTINF:-1 tvg-id="racernetwork.us" tvg-name="Racer Network" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Racer%20Network.png?raw=true" group-title="US Sports",Racer Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325887.ts
+#EXTINF:-1 tvg-id="465231" tvg-name="Racer Select" tvg-logo="https://image.xumo.com/v1/channels/channel/99951269/160x160.webp?type=color_onBlack" group-title="US Sports",Racer Select
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1536498.ts
+#EXTINF:-1 tvg-id="golfpass.us" tvg-name="Golfpass" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fgolf-pass.brightspotcdn.com%2F54%2Fbd%2Fd24ade96464481805cd2e54a2854%2Fgp-primary-logo-rgb-pos-resized.png&f=1&nofb=1&ipt=25b592ae0302f6d69da1463b5f6562f31181c939a8cd54675ff234e7728ebda4" group-title="US Sports",Golfpass
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1536741.ts
+#EXTINF:-1 tvg-id="pickleballtv.us" tvg-name="Pickleball TV" tvg-logo="https://raw.githubusercontent.com/K-yzu/Logos/017614c4c15614d413b566b70499e775a9c08bee/TV%3AUS2/Pickleball.png" group-title="US Sports",Pickleball TV (PBTV)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1005880.ts
+#EXTINF:-1 tvg-id="billiardtv.us" tvg-name="Billiard TV" tvg-logo="https://logo.m3uassets.com/billiardtv.png" group-title="US Sports",Billiard TV
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1536949.ts
+#EXTINF:-1 tvg-id="I531.46737.schedulesdirect.org" tvg-name="Outdoor Channel" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Outdoor%20Channel%20HD.png?raw=true" group-title="US Sports",Outdoor Channel
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325838.ts
+#EXTINF:-1 tvg-id="pursuitchannel.us" tvg-name="Pursuit Channel" tvg-logo="https://pursuitchannel.com/wp-content/uploads/2021/02/All-white-Logo.png" group-title="US Sports",Pursuit Channel
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325874.ts
+#EXTINF:-1 tvg-id="sportsmanchannel.us" tvg-name="Sportsman Channel" tvg-logo="https://logo.m3uassets.com/sportsmanchannel.png" group-title="US Sports",Sportsman Channel
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325044.ts
+#EXTINF:-1 tvg-id="fandueltv.us" tvg-name="Fanduel TV Racing" tvg-logo="https://logo.m3uassets.com/fandueltv.png" group-title="US Sports",Fanduel TV Racing
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1036213.ts
+#EXTINF:-1 tvg-id="pickletv.us" tvg-name="Pickletv" tvg-logo="https://logo.m3uassets.com/pickletv.png" group-title="US Sports",PickleTV
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2162764.ts
+#EXTINF:-1 tvg-id="golfchannel.us" tvg-name="Golf Channel" tvg-logo="https://logo.m3uassets.com/golfchannel.png" group-title="US Sports",Golf Channel
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325003.ts
+#EXTINF:-1 tvg-id="pickleballtv.us" tvg-name="Pickleball Tv" tvg-logo="https://raw.githubusercontent.com/K-yzu/Logos/017614c4c15614d413b566b70499e775a9c08bee/TV%3AUS2/Pickleball.png" group-title="US Sports",Pickleball TV (PBTV Backup)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2161875.ts
+#EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" tvg-logo="https://logo.m3uassets.com/tennischannel.png" group-title="US Sports",Tennis Channel
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325092.ts
+#EXTINF:-1 tvg-id="TNTPacific.us" tvg-name="Tnt West" tvg-logo="https://logo.m3uassets.com/tntwest.png" group-title="US Sports",TNT (West)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325881.ts
+#EXTINF:-1 tvg-id="skysportsmainevent.uk" tvg-name="Sky Sports Main Event ᵁᴴᴰ ᴴᴰᴿ" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Sky%20Sports%20Main%20Event%20UHD.png?raw=true" group-title="UK & International Sports",Sky Sports Main Event ᵁᴴᴰ ᴴᴰᴿ
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/950402.ts
+#EXTINF:-1 tvg-id="skysportsmainevent.uk" tvg-name="Sky Sports Main Event ᵁᴴᴰ ᴴᴰᴿ (Backup)" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Sky%20Sports%20Main%20Event%20UHD.png?raw=true" group-title="UK & International Sports",Sky Sports Main Event ᵁᴴᴰ ᴴᴰᴿ (Backup)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1544240.ts
+#EXTINF:-1 tvg-id="skysportsmainevent.uk" tvg-name="Sky Sports Main Event ᴴᴰ" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Sky%20Sports%20Main%20Event%20HD.png?raw=true" group-title="UK & International Sports",Sky Sports Main Event ᴴᴰ
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1562535.ts
+#EXTINF:-1 tvg-id="skysports1.uk" tvg-name="Sky Sports 1 ᵁᴴᴰ ᴴᴰᴿ" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Sky%20Sports%201%20UHD.png?raw=true" group-title="UK & International Sports",Sky Sports 1 ᵁᴴᴰ ᴴᴰᴿ
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1527597.ts
+#EXTINF:-1 tvg-id="skysports2.uk" tvg-name="Sky Sports 2 ᵁᴴᴰ ᴴᴰᴿ" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Sky%20Sports%202%20UHD.png?raw=true" group-title="UK & International Sports",Sky Sports 2 ᵁᴴᴰ ᴴᴰᴿ
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/950399.ts
+#EXTINF:-1 tvg-id="skysportsf1.uk" tvg-name="Sky Sports F1 ᵁᴴᴰ ᴴᴰᴿ" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Sky%20Sports%20F1%20UHD.png?raw=true" group-title="UK & International Sports",Sky Sports F1 ᵁᴴᴰ ᴴᴰᴿ
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/950401.ts
+#EXTINF:-1 tvg-id="skysportsf1.uk" tvg-name="Sky Sports F1 ᴴᴰ" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Sky%20Sports%20F1%20HD.png?raw=true" group-title="UK & International Sports",Sky Sports F1 ᴴᴰ
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2043940.ts
+#EXTINF:-1 tvg-id="skysportsnews.uk" tvg-name="Sky Sports News" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Sky%20Sports%20News%20HD.png?raw=true" group-title="UK & International Sports",Sky Sports News
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1527641.ts
+#EXTINF:-1 tvg-id="skysportspremierleague.uk" tvg-name="Sky Sports Premier League" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Sky%20Sports%20Premier%20League%20HD.png?raw=true" group-title="UK & International Sports",Sky Sports Premier League
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/588045.ts
+#EXTINF:-1 tvg-id="skysportsfootball.uk" tvg-name="Sky Sports Football" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Sky%20Sports%20Football%20HD.png?raw=true" group-title="UK & International Sports",Sky Sports Football
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1527635.ts
+#EXTINF:-1 tvg-id="skysportscricket.uk" tvg-name="Sky Sports Cricket" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Sky%20Sports%20Cricket%20HD.png?raw=true" group-title="UK & International Sports",Sky Sports Cricket
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1290236.ts
+#EXTINF:-1 tvg-id="skysportsgolf.uk" tvg-name="Sky Sports Golf" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Sky%20Sports%20Golf%20HD.png?raw=true" group-title="UK & International Sports",Sky Sports Golf
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1527623.ts
+#EXTINF:-1 tvg-id="skysportstennis.uk" tvg-name="Sky Sports Tennis" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Sky%20Sports%20Tennis%20HD.png?raw=true" group-title="UK & International Sports",Sky Sports Tennis
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1527629.ts
+#EXTINF:-1 tvg-id="skysportsactionhd.uk" tvg-name="Sky Sports NFL" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Sky%20Sports%20NFL%20HD.png?raw=true" group-title="UK & International Sports",Sky Sports NFL
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1527627.ts
+#EXTINF:-1 tvg-id="skysportsmix.uk" tvg-name="Sky Sports Mix" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Sky%20Sports%20Mix%20HD.png?raw=true" group-title="UK & International Sports",Sky Sports Mix
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1562531.ts
+#EXTINF:-1 tvg-id="skysportsplus.uk" tvg-name="Sky Sports +" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Sky%20Sports%20+%20HD.png?raw=true" group-title="UK & International Sports",Sky Sports +
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1562530.ts
+#EXTINF:-1 tvg-id="skysportsracing.uk" tvg-name="Sky Sports Racing" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Sky%20Sports%20Racing%20HD.png?raw=true" group-title="UK & International Sports",Sky Sports Racing
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1562528.ts
+#EXTINF:-1 tvg-id="tntultimate.uk" tvg-name="TNT Sports Ultimate ᵁᴴᴰ ᴴᴰᴿ" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/TNT%20Sports%20Ultimate%20UHD.png?raw=true" group-title="UK & International Sports",TNT Sports Ultimate ᵁᴴᴰ ᴴᴰᴿ
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1069751.ts
+#EXTINF:-1 tvg-id="tntsports1.uk" tvg-name="TNT Sports 1" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/TNT%20Sports%201%20HD.png?raw=true" group-title="UK & International Sports",TNT Sports 1
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1527617.ts
+#EXTINF:-1 tvg-id="tntsports2.uk" tvg-name="TNT Sports 2" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/TNT%20Sports%202%20HD.png?raw=true" group-title="UK & International Sports",TNT Sports 2
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1527615.ts
+#EXTINF:-1 tvg-id="tntsports3.uk" tvg-name="TNT Sports 3" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/TNT%20Sports%203%20HD.png?raw=true" group-title="UK & International Sports",TNT Sports 3
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1527613.ts
+#EXTINF:-1 tvg-id="tntsports4.uk" tvg-name="TNT Sports 4" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/TNT%20Sports%204%20HD.png?raw=true" group-title="UK & International Sports",TNT Sports 4
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1290319.ts
+#EXTINF:-1 tvg-id="PremierSports1.ie" tvg-name="Premier Sports 1" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Premier%20Sports%201%20HD.png?raw=true" group-title="UK & International Sports",Premier Sports 1
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1562520.ts
+#EXTINF:-1 tvg-id="PremierSports2.ie" tvg-name="Premier Sports 2" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Premier%20Sports%202%20HD.png?raw=true" group-title="UK & International Sports",Premier Sports 2
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1562519.ts
+#EXTINF:-1 tvg-id="premiersportsrugby.uk" tvg-name="Premier Sports Rugby" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Premier%20Sports%20Rugby.png?raw=true" group-title="UK & International Sports",Premier Sports Rugby
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1744757.ts
+#EXTINF:-1 tvg-id="premiersportsrugby.uk" tvg-name="Premier Sports Rugby (Backup)" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Premier%20Sports%20Rugby.png?raw=true" group-title="UK & International Sports",Premier Sports Rugby (Backup)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1744758.ts
+#EXTINF:-1 tvg-id="eurosport1.uk" tvg-name="Eurosport 1" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Eurosport%201%20HD.png?raw=true" group-title="UK & International Sports",Eurosport 1
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1290304.ts
+#EXTINF:-1 tvg-id="eurosport2.us" tvg-name="Eurosport 2" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Eurosport%202%20HD.png?raw=true" group-title="UK & International Sports",Eurosport 2
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1562502.ts
+#EXTINF:-1 tvg-id="beINSPORTS.sg" tvg-name="beIN Sports 1" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Bein%20Sports%201.png?raw=true" group-title="UK & International Sports",beIN Sports 1
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1968698.ts
+#EXTINF:-1 tvg-id="beINSPORTS2.sg" tvg-name="beIN SPORTS 2" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Bein%20Sports%202.png?raw=true" group-title="UK & International Sports",beIN SPORTS 2
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1968697.ts
+#EXTINF:-1 tvg-id="beINSPORTS3.sg" tvg-name="beIN SPORTS 3" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Bein%20Sports%203.png?raw=true" group-title="UK & International Sports",beIN SPORTS 3
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1968696.ts
+#EXTINF:-1 tvg-id="mutv.uk" tvg-name="Manchester United TV" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/MUTV%20HD.png?raw=true" group-title="UK & International Sports",Manchester United TV
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/588055.ts
+#EXTINF:-1 tvg-id="lfctv.uk" tvg-name="Liverpool FC TV" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/LFCTV%20HD.png?raw=true" group-title="UK & International Sports",Liverpool FC TV
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1290225.ts
+#EXTINF:-1 tvg-id="laligatv.uk" tvg-name="LaLiga TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2e/LaLiga_TV_Bar_HD.png" group-title="UK & International Sports",LaLiga TV
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1290226.ts
+#EXTINF:-1 tvg-id="racing.uk" tvg-name="Racing TV" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Racing%20TV%20HD.png?raw=true" group-title="UK & International Sports",Racing TV
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/587988.ts
+#EXTINF:-1 tvg-id="EPL01.v" tvg-name="Premier League+ 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394" group-title="UK & International Sports",Premier League+ 1
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2125967.ts
+#EXTINF:-1 tvg-id="EPL02.v" tvg-name="Premier League+ 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394" group-title="UK & International Sports",Premier League+ 2
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2125966.ts
+#EXTINF:-1 tvg-id="EPL03.v" tvg-name="Premier League+ 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394" group-title="UK & International Sports",Premier League+ 3
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2125965.ts
+#EXTINF:-1 tvg-id="EPL04.v" tvg-name="Premier League+ 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394" group-title="UK & International Sports",Premier League+ 4
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2125964.ts
+#EXTINF:-1 tvg-id="EPL05.v" tvg-name="Premier League+ 5" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394" group-title="UK & International Sports",Premier League+ 5
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2125963.ts
+#EXTINF:-1 tvg-id="EPL06.v" tvg-name="Premier League+ 6" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394" group-title="UK & International Sports",Premier League+ 6
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2125962.ts
+#EXTINF:-1 tvg-id="EPL07.v" tvg-name="Premier League+ 7" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394" group-title="UK & International Sports",Premier League+ 7
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2125961.ts
+#EXTINF:-1 tvg-id="EPL08.v" tvg-name="Premier League+ 8" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394" group-title="UK & International Sports",Premier League+ 8
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2125960.ts
+#EXTINF:-1 tvg-id="EPL09.v" tvg-name="Premier League+ 9" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394" group-title="UK & International Sports",Premier League+ 9
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2125959.ts
+#EXTINF:-1 tvg-id="EPL10.v" tvg-name="Premier League+ 10" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394" group-title="UK & International Sports",Premier League+ 10
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2125958.ts
+#EXTINF:-1 tvg-id="AFCBournemouth.epl" tvg-name="AFC Bournemouth" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/EPL%20Teams/AFC%20Bournemouth%20FC.png?raw=true" group-title="UK & International Sports",AFC Bournemouth
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/607451.ts
+#EXTINF:-1 tvg-id="Arsenal.epl" tvg-name="Arsenal" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/EPL%20Teams/Arsenal%20FC.png?raw=true" group-title="UK & International Sports",Arsenal
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/607449.ts
+#EXTINF:-1 tvg-id="AstonVilla.epl" tvg-name="Aston Villa" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/EPL%20Teams/Aston%20Villa%20FC.png?raw=true" group-title="UK & International Sports",Aston Villa
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/607450.ts
+#EXTINF:-1 tvg-id="BrentfordFC.epl" tvg-name="Brentford" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/EPL%20Teams/Brentford%20FC.png?raw=true" group-title="UK & International Sports",Brentford
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/607452.ts
+#EXTINF:-1 tvg-id="BrightonAndHoveAlbionFC.epl" tvg-name="Brighton & Hove" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/EPL%20Teams/Brighton%20FC.png?raw=true" group-title="UK & International Sports",Brighton & Hove
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/607453.ts
+#EXTINF:-1 tvg-id="Chelsea.epl" tvg-name="Chelsea" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/EPL%20Teams/Chelsea%20FC.png?raw=true" group-title="UK & International Sports",Chelsea
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/607454.ts
+#EXTINF:-1 tvg-id="CrystalPalace.epl" tvg-name="Crystal Palace" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/EPL%20Teams/Crystal%20Palace%20FC.png?raw=true" group-title="UK & International Sports",Crystal Palace
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/607455.ts
+#EXTINF:-1 tvg-id="Everton.epl" tvg-name="Everton" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/EPL%20Teams/Everton%20FC.png?raw=true" group-title="UK & International Sports",Everton
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/607456.ts
+#EXTINF:-1 tvg-id="Fulham.epl" tvg-name="Fulham" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/EPL%20Teams/Fulham%20FC.png?raw=true" group-title="UK & International Sports",Fulham
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/607457.ts
+#EXTINF:-1 tvg-id="IpswichTown.efl" tvg-name="Ipswich" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/EFL%20Teams/Championship/Ipswich%20Town.png?raw=true" group-title="UK & International Sports",Ipswich
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1032877.ts
+#EXTINF:-1 tvg-id="LeedsUnited.efl" tvg-name="Leeds United" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/EPL%20Teams/Leeds%20United%20FC.png?raw=true" group-title="UK & International Sports",Leeds United
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1544235.ts
+#EXTINF:-1 tvg-id="Liverpool.epl" tvg-name="Liverpool" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/EPL%20Teams/Liverpool%20FC.png?raw=true" group-title="UK & International Sports",Liverpool
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/607458.ts
+#EXTINF:-1 tvg-id="ManchesterCity.epl" tvg-name="Manchester City" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/EPL%20Teams/Manchester%20City%20FC.png?raw=true" group-title="UK & International Sports",Manchester City
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/607459.ts
+#EXTINF:-1 tvg-id="ManchesterUnited.epl" tvg-name="Manchester United" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/EPL%20Teams/Manchester%20United%20FC.png?raw=true" group-title="UK & International Sports",Manchester United
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/607460.ts
+#EXTINF:-1 tvg-id="NewcastleUnited.epl" tvg-name="Newcastle United" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/EPL%20Teams/Newcastle%20United%20FC.png?raw=true" group-title="UK & International Sports",Newcastle United
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/607461.ts
+#EXTINF:-1 tvg-id="NottinghamForest.epl" tvg-name="Nottingham Forest" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/EPL%20Teams/Nottingham%20Forest%20FC.png?raw=true" group-title="UK & International Sports",Nottingham Forest
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/607462.ts
+#EXTINF:-1 tvg-id="Sunderland.epl" tvg-name="Sunderland" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/EPL%20Teams/Sunderland%20AFC.png?raw=true" group-title="UK & International Sports",Sunderland
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1544236.ts
+#EXTINF:-1 tvg-id="TottenhamHotspur.epl" tvg-name="Tottenham" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/EPL%20Teams/Tottenham%20FC.png?raw=true" group-title="UK & International Sports",Tottenham
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/607463.ts
+#EXTINF:-1 tvg-id="hubpremier1.sg" tvg-name="Hub Premier 1" tvg-logo="https://logo.m3uassets.com/hubpremier1.png" group-title="UK & International Sports",Hub Premier 1
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/620786.ts
+#EXTINF:-1 tvg-id="hubpremier2.sg" tvg-name="Hub Premier 2" tvg-logo="https://logo.m3uassets.com/hubpremier2.png" group-title="UK & International Sports",Hub Premier 2
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/620785.ts
+#EXTINF:-1 tvg-id="hubpremier2.sg" tvg-name="Hub Premier 2 ᵁᴴᴰ" tvg-logo="https://logo.m3uassets.com/hubpremier2.png" group-title="UK & International Sports",Hub Premier 2 ᵁᴴᴰ
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/620787.ts
+#EXTINF:-1 tvg-id="hubpremier3.sg" tvg-name="Hub Premier 3" tvg-logo="https://logo.m3uassets.com/hubpremier3.png" group-title="UK & International Sports",Hub Premier 3
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/620784.ts
+#EXTINF:-1 tvg-id="hubpremier4.sg" tvg-name="Hub Premier 4" tvg-logo="https://logo.m3uassets.com/hubpremier4.png" group-title="UK & International Sports",Hub Premier 4
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/620783.ts
+#EXTINF:-1 tvg-id="hubpremier5.sg" tvg-name="Hub Premier 5" tvg-logo="https://logo.m3uassets.com/hubpremier5.png" group-title="UK & International Sports",Hub Premier 5
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/620782.ts
+#EXTINF:-1 tvg-id="hubpremier6.sg" tvg-name="Hub Premier 6" tvg-logo="https://logo.m3uassets.com/hubpremier6.png" group-title="UK & International Sports",Hub Premier 6
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/620781.ts
+#EXTINF:-1 tvg-id="hubpremier8.sg" tvg-name="Hub Premier 8" tvg-logo="https://logo.m3uassets.com/hubpremier8.png" group-title="UK & International Sports",Hub Premier 8
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/620779.ts
+#EXTINF:-1 tvg-id="AthleticClub.laliga" tvg-name="Athletic Club" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/LaLiga%20Teams/Athletic%20Club.png?raw=true" group-title="UK & International Sports",Athletic Club
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/621404.ts
+#EXTINF:-1 tvg-id="AtlticoMadrid.laliga" tvg-name="Atlético Madrid" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/LaLiga%20Teams/Atletico%20Madrid.png?raw=true" group-title="UK & International Sports",Atlético Madrid
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/621405.ts
+#EXTINF:-1 tvg-id="Barcelona.laliga" tvg-name="Barcelona" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/LaLiga%20Teams/Barcelona.png?raw=true" group-title="UK & International Sports",Barcelona
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/621406.ts
+#EXTINF:-1 tvg-id="CeltaVigo.laliga" tvg-name="Celta Vigo" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/LaLiga%20Teams/Celta%20Vigo.png?raw=true" group-title="UK & International Sports",Celta Vigo
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/621391.ts
+#EXTINF:-1 tvg-id="Deportivo.laliga" tvg-name="Deportivo La Coruna" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/LaLiga%20Teams/Deportivo%20La%20Coruna.png?raw=true" group-title="UK & International Sports",Deportivo La Coruna
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2125763.ts
+#EXTINF:-1 tvg-id="Getafe.laliga" tvg-name="Getafe" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/LaLiga%20Teams/Getafe.png?raw=true" group-title="UK & International Sports",Getafe
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/621392.ts
+#EXTINF:-1 tvg-id="Osasuna.laliga" tvg-name="Osasuna" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/LaLiga%20Teams/Osasuna.png?raw=true" group-title="UK & International Sports",Osasuna
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/621397.ts
+#EXTINF:-1 tvg-id="RayoVallecano.laliga" tvg-name="Rayo Vallecano" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/LaLiga%20Teams/Rayo%20Vallecano.png?raw=true" group-title="UK & International Sports",Rayo Vallecano
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/621398.ts
+#EXTINF:-1 tvg-id="RealBetis.laliga" tvg-name="Real Betis" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/LaLiga%20Teams/Real%20Betis.png?raw=true" group-title="UK & International Sports",Real Betis
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/621402.ts
+#EXTINF:-1 tvg-id="RealMadrid.laliga" tvg-name="Real Madrid" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/LaLiga%20Teams/Real%20Madrid.png?raw=true" group-title="UK & International Sports",Real Madrid
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/621407.ts
+#EXTINF:-1 tvg-id="RealSociedad.laliga" tvg-name="Real Sociedad" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/LaLiga%20Teams/Real%20Sociedad.png?raw=true" group-title="UK & International Sports",Real Sociedad
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/621403.ts
+#EXTINF:-1 tvg-id="Sevilla.laliga" tvg-name="Sevilla" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/LaLiga%20Teams/Sevilla.png?raw=true" group-title="UK & International Sports",Sevilla
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/621399.ts
+#EXTINF:-1 tvg-id="Valencia.laliga" tvg-name="Valencia" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/LaLiga%20Teams/Valencia.png?raw=true" group-title="UK & International Sports",Valencia
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/621400.ts
+#EXTINF:-1 tvg-id="Villarreal.laliga" tvg-name="Villareal" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/LaLiga%20Teams/Villarreal.png?raw=true" group-title="UK & International Sports",Villareal
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/621401.ts
+#EXTINF:-1 tvg-id="tsn1.ca" tvg-name="TSN" tvg-logo="https://logo.m3uassets.com/catsn1.png" group-title="UK & International Sports",TSN
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1239048.ts
+#EXTINF:-1 tvg-id="tsn2.ca" tvg-name="TSN 2" tvg-logo="https://logo.m3uassets.com/tsn2.png" group-title="UK & International Sports",TSN 2
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1239038.ts
+#EXTINF:-1 tvg-id="tsn3.ca" tvg-name="TSN 3" tvg-logo="https://logo.m3uassets.com/tsn3.png" group-title="UK & International Sports",TSN 3
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1239030.ts
+#EXTINF:-1 tvg-id="tsn4.ca" tvg-name="TSN 4" tvg-logo="https://logo.m3uassets.com/tsn4.png" group-title="UK & International Sports",TSN 4
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1239023.ts
+#EXTINF:-1 tvg-id="tsn5.ca" tvg-name="TSN 5" tvg-logo="https://logo.m3uassets.com/tsn5.png" group-title="UK & International Sports",TSN 5
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1239014.ts
+#EXTINF:-1 tvg-id="Sportsnet.4K.ca2" tvg-name="Sportsnet Event 4K ᵁᴴᴰ" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Sportsnet%20One%204K.png?raw=true" group-title="UK & International Sports",Sportsnet Event 4K ᵁᴴᴰ
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1803789.ts
+#EXTINF:-1 tvg-id="sportsneteast.ca" tvg-name="Sportsnet East" tvg-logo="https://logo.m3uassets.com/sportsnet.png" group-title="UK & International Sports",Sportsnet East
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1238999.ts
+#EXTINF:-1 tvg-id="sportsnetwest.ca" tvg-name="Sportsnet West" tvg-logo="https://logo.m3uassets.com/sportsnetwest.png" group-title="UK & International Sports",Sportsnet West
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1238968.ts
+#EXTINF:-1 tvg-id="sportsnetontario.ca" tvg-name="Sportsnet Ontario" tvg-logo="https://logo.m3uassets.com/sportsnetontario.png" group-title="UK & International Sports",Sportsnet Ontario
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1238983.ts
+#EXTINF:-1 tvg-id="sportsnetpacific.ca" tvg-name="Sportsnet Pacific" tvg-logo="https://logo.m3uassets.com/sportsnetpacific.png" group-title="UK & International Sports",Sportsnet Pacific
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1238976.ts
+#EXTINF:-1 tvg-id="sportsnetworld.ca" tvg-name="Sportsnet World" tvg-logo="https://logo.m3uassets.com/sportsnetworld.png" group-title="UK & International Sports",Sportsnet World
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1238961.ts
+#EXTINF:-1 tvg-id="sportsnet360.ca" tvg-name="Sportsnet 360" tvg-logo="https://logo.m3uassets.com/sportsnet360.png" group-title="UK & International Sports",Sportsnet 360
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1239006.ts
+#EXTINF:-1 tvg-id="sportsnetone.ca" tvg-name="Sportsnet One" tvg-logo="https://logo.m3uassets.com/sportsnetone.png" group-title="UK & International Sports",Sportsnet One
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1238991.ts
+#EXTINF:-1 tvg-id="beinsports.ca" tvg-name="Bein Sports" tvg-logo="https://logo.m3uassets.com/beinsports.png" group-title="UK & International Sports",Bein Sports
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/414148.ts
+#EXTINF:-1 tvg-id="onesoccer.ca" tvg-name="One Soccer" tvg-logo="https://logo.m3uassets.com/onesoccer.png" group-title="UK & International Sports",One Soccer
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/751301.ts
+#EXTINF:-1 tvg-id="foxnews.us" tvg-name="FOX News" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Fox%20News%20HD.png?raw=true" group-title="US News",FOX News
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429591.ts
+#EXTINF:-1 tvg-id="cnn.us" tvg-name="CNN" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/CNN%20HD.png?raw=true" group-title="US News",CNN
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/324963.ts
+#EXTINF:-1 tvg-id="msnbc.us" tvg-name="MS Now" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/MS%20Now.png?raw=true" group-title="US News",MS Now
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/324922.ts
+#EXTINF:-1 tvg-id="cnbc.us" tvg-name="CNBC" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/CNBC%20HD.png?raw=true" group-title="US News",CNBC
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/324929.ts
+#EXTINF:-1 tvg-id="foxbusinessnetworkwest.us" tvg-name="FOX Business" tvg-logo="https://logo.m3uassets.com/foxbusinessnetwork.png" group-title="US News",FOX Business
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429595.ts
+#EXTINF:-1 tvg-id="bloomberg.us" tvg-name="Bloomberg TV" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Bloomberg%20TV%20HD.png?raw=true" group-title="US News",Bloomberg TV
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325904.ts
+#EXTINF:-1 tvg-id="newsmaxtv.us" tvg-name="Newsmax" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Newsmax%20TV.png?raw=true" group-title="US News",Newsmax
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1199343.ts
+#EXTINF:-1 tvg-id="newsnation.us" tvg-name="News Nation" tvg-logo="https://logo.m3uassets.com/newsnation.png" group-title="US News",News Nation
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/856507.ts
+#EXTINF:-1 tvg-id="oneamericanews.us" tvg-name="One American News Network" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/One%20America%20News%20Network.png?raw=true" group-title="US News",One American News Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/324955.ts
+#EXTINF:-1 tvg-id="blazetv.us" tvg-name="Blaze TV" tvg-logo="https://logo.m3uassets.com/blazetv.png" group-title="US News",Blaze TV
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/436664.ts
+#EXTINF:-1 tvg-id="thefirst.us" tvg-name="The First" tvg-logo="https://logo.m3uassets.com/thefirst.png" group-title="US News",The First
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1569501.ts
+#EXTINF:-1 tvg-id="nbcnewsnow.us" tvg-name="NBC News Now" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/NBC%20News%20Now.png?raw=true" group-title="US News",NBC News Now
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1820224.ts
+#EXTINF:-1 tvg-id="abcnewslive.us" tvg-name="ABC News Live" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/ABC/ABC%20News%20Live.png?raw=true" group-title="US News",ABC News Live
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/324915.ts
+#EXTINF:-1 tvg-id="dummy-1133182" tvg-name="CBS News 24/7" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/CBS/CBS%20News%2024%207.png?raw=true" group-title="US News",CBS News 24/7
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/324930.ts
+#EXTINF:-1 tvg-id="livenowfromfox.us" tvg-name="FOX Live Now" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.fubo.tv%2Fstation_logos%2Ffox_LiveNOW_m.png%3Ftrim%3Dauto%26ch%3Dwidth%26auto%3Dformat%252Ccompress%26w%3D0.4%26h%3D0.4&f=1&nofb=1&ipt=c45526ca44a5cdfcadf4c118004ec7250abec87a1e69d6c2e06aacd527a18922" group-title="US News",FOX Live Now
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1536649.ts
+#EXTINF:-1 tvg-id="spectrumny1news.us" tvg-name="Spectrum News NY1" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Spectrum%20News%20NY1.png?raw=true" group-title="US News",Spectrum News NY1
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/926250.ts
+#EXTINF:-1 tvg-id="cspan.us" tvg-name="C-SPAN" tvg-logo="https://logo.m3uassets.com/cspan1.png" group-title="US News",C-SPAN
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/324956.ts
+#EXTINF:-1 tvg-id="cspan2.us" tvg-name="C-SPAN 2" tvg-logo="https://logo.m3uassets.com/cspan2.png" group-title="US News",C-SPAN 2
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/324957.ts
+#EXTINF:-1 tvg-id="cspan3.us" tvg-name="C-SPAN 3" tvg-logo="https://logo.m3uassets.com/cspan3.png" group-title="US News",C-SPAN 3
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/434017.ts
+#EXTINF:-1 tvg-id="kbdidt.us" tvg-name="PBS" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/PBS.png?raw=true" group-title="US News",PBS
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325811.ts
+#EXTINF:-1 tvg-id="comedycentral.us" tvg-name="Comedy Central" tvg-logo="https://logo.m3uassets.com/comedycentral.png" group-title="US Entertainment",Comedy Central
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325781.ts
+#EXTINF:-1 tvg-id="cartoonnetworkadultswim.us" tvg-name="Cartoon Network" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Cartoon%20Network%20HD.png?raw=true" group-title="US Entertainment",Cartoon Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/7236.ts
+#EXTINF:-1 tvg-id="cartoonnetworkwest.us" tvg-name="Cartoon Network (West)" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Cartoon%20Network%20HD.png?raw=true" group-title="US Entertainment",Cartoon Network (West)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/324981.ts
+#EXTINF:-1 tvg-id="dummy-651061" tvg-name="Family Guy" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2F1000logos.net%2Fwp-content%2Fuploads%2F2020%2F11%2FFamily-Guy-Logo.png&f=1&nofb=1&ipt=93d764e0b1c36aaa4cbb50342a0745389e2de882d3fb890852a280944de54391" group-title="US Entertainment",Family Guy
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/485279.ts
+#EXTINF:-1 tvg-id="fx.us" tvg-name="FX" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/FX%20HD.png?raw=true" group-title="US Entertainment",FX
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325784.ts
+#EXTINF:-1 tvg-id="fxxwest.us" tvg-name="FXX" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/FXX%20HD.png?raw=true" group-title="US Entertainment",FXX
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325861.ts
+#EXTINF:-1 tvg-id="theweatherchannel.us" tvg-name="The Weather Channel" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/The%20Weather%20Channel%20HD.png?raw=true" group-title="US Entertainment",The Weather Channel
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325787.ts
+#EXTINF:-1 tvg-id="foxweather.us" tvg-name="FOX Weather" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Fox%20Weather.png?raw=true" group-title="US Entertainment",FOX Weather
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/890808.ts
+#EXTINF:-1 tvg-id="accuweathernow.us" tvg-name="Accuweather Now" tvg-logo="https://logo.m3uassets.com/accuweather.png" group-title="US Entertainment",Accuweather Now
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1537016.ts
+#EXTINF:-1 tvg-id="tvland.us" tvg-name="TV Land" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/TV%20Land.png?raw=true" group-title="US Entertainment",TV Land
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325797.ts
+#EXTINF:-1 tvg-id="paramountnetwork.us" tvg-name="Paramount" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Paramount%20Network%20HD.png?raw=true" group-title="US Entertainment",Paramount
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325806.ts
+#EXTINF:-1 tvg-id="foodnetwork.us" tvg-name="Food Network" tvg-logo="https://logo.m3uassets.com/foodnetwork.png" group-title="US Entertainment",Food Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325821.ts
+#EXTINF:-1 tvg-id="cookingchannel.us" tvg-name="Cooking Channel" tvg-logo="https://logo.m3uassets.com/cookingchannel.png" group-title="US Entertainment",Cooking Channel
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325825.ts
+#EXTINF:-1 tvg-id="animalplanet.us" tvg-name="Animal Planet" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Animal%20Planet%20HD.png?raw=true" group-title="US Entertainment",Animal Planet
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325780.ts
+#EXTINF:-1 tvg-id="lovenature.us" tvg-name="Love Nature" tvg-logo="https://logo.m3uassets.com/lovenature.png" group-title="US Entertainment",Love Nature
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1536637.ts
+#EXTINF:-1 tvg-id="discoverychannel.us" tvg-name="Discovery Channel" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Discovery%20HD.png?raw=true" group-title="US Entertainment",Discovery Channel
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325775.ts
+#EXTINF:-1 tvg-id="discoveryfamily.us" tvg-name="Discovery Family" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Discovery%20Family.png?raw=true" group-title="US Entertainment",Discovery Family
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325776.ts
+#EXTINF:-1 tvg-id="nationalgeographic.us" tvg-name="National Geographic" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/National%20Geographic%20HD.png?raw=true" group-title="US Entertainment",National Geographic
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325786.ts
+#EXTINF:-1 tvg-id="nationalgeographicwild.us" tvg-name="National Geographic Wild" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/National%20Geographic%20Wild%20HD.png?raw=true" group-title="US Entertainment",National Geographic Wild
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325785.ts
+#EXTINF:-1 tvg-id="history.us" tvg-name="History Channel" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/History%20HD.png?raw=true" group-title="US Entertainment",History Channel
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325777.ts
+#EXTINF:-1 tvg-id="destinationamerica.us" tvg-name="Destination America" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Destination%20America%20HD.png?raw=true" group-title="US Entertainment",Destination America
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325833.ts
+#EXTINF:-1 tvg-id="travelchannel.us" tvg-name="Travel Channel" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Travel%20Channel.png?raw=true" group-title="US Entertainment",Travel Channel
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325772.ts
+#EXTINF:-1 tvg-id="amc.us" tvg-name="AMC" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/AMC%20HD.png?raw=true" group-title="US Entertainment",AMC
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325778.ts
+#EXTINF:-1 tvg-id="a&e.us" tvg-name="A&E" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/AandE%20HD.png?raw=true" group-title="US Entertainment",A&E
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325830.ts
+#EXTINF:-1 tvg-id="dummy-1745179" tvg-name="Cops" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcops.com%2Fwp-content%2Fuploads%2F2024%2F12%2FCops_Logo.png&f=1&nofb=1&ipt=a5082d288a4bebf795781b9382c8ae3801a3f23cdb3407777c5725b1cd3a14ae" group-title="US Entertainment",Cops
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1600785.ts
+#EXTINF:-1 tvg-id="syfywest.us" tvg-name="Syfy" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Syfy%20HD.png?raw=true" group-title="US Entertainment",Syfy
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325878.ts
+#EXTINF:-1 tvg-id="mtv.us" tvg-name="MTV" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/MTV%20HD.png?raw=true" group-title="US Entertainment",MTV
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325793.ts
+#EXTINF:-1 tvg-id="mtv2west.us" tvg-name="MTV 2" tvg-logo="https://logo.m3uassets.com/mtv2.png" group-title="US Entertainment",MTV 2
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325837.ts
+#EXTINF:-1 tvg-id="hgtv.us" tvg-name="HGTV" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/HGTV%20HD.png?raw=true" group-title="US Entertainment",HGTV
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325791.ts
+#EXTINF:-1 tvg-id="hgtv.us" tvg-name="HGTV (Backup)" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/HGTV%20HD.png?raw=true" group-title="US Entertainment",HGTV (Backup)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2162980.ts
+#EXTINF:-1 tvg-id="magnolianetwork.us" tvg-name="Magnolia Network" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Magnolia.png?raw=true" group-title="US Entertainment",Magnolia Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/510969.ts
+#EXTINF:-1 tvg-id="tlc.us" tvg-name="TLC" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/TLC%20HD.png?raw=true" group-title="US Entertainment",TLC
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325801.ts
+#EXTINF:-1 tvg-id="vh1.us" tvg-name="VH1" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/VH1%20HD.png?raw=true" group-title="US Entertainment",VH1
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/718277.ts
+#EXTINF:-1 tvg-id="e!entertainmenttelevision.us" tvg-name="E! Entertainment" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/E.png?raw=true" group-title="US Entertainment",E! Entertainment
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325822.ts
+#EXTINF:-1 tvg-id="pop.us" tvg-name="POP" tvg-logo="https://logo.m3uassets.com/pop.png" group-title="US Entertainment",POP
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325810.ts
+#EXTINF:-1 tvg-id="hallmarkchannel.us" tvg-name="Hallmark" tvg-logo="https://logo.m3uassets.com/hallmark.png" group-title="US Entertainment",Hallmark
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325790.ts
+#EXTINF:-1 tvg-id="hallmarkfamily.us" tvg-name="Hallmark Family" tvg-logo="https://logo.m3uassets.com/hallmark.png" group-title="US Entertainment",Hallmark Family
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325835.ts
+#EXTINF:-1 tvg-id="hallmarkmoviesmysteries.us" tvg-name="Hallmark Movies & Mysteries" tvg-logo="https://logo.m3uassets.com/hallmarkmoviesandmysteries.png" group-title="US Entertainment",Hallmark Movies & Mysteries
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325789.ts
+#EXTINF:-1 tvg-id="bet.us" tvg-name="BET" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/BET.png?raw=true" group-title="US Entertainment",BET
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325826.ts
+#EXTINF:-1 tvg-id="betgospel.us" tvg-name="BET Gospel" tvg-logo="https://logo.m3uassets.com/betgospel.png" group-title="US Entertainment",BET Gospel
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325847.ts
+#EXTINF:-1 tvg-id="bether.us" tvg-name="BET HER" tvg-logo="https://logo.m3uassets.com/bether.png" group-title="US Entertainment",BET HER
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325849.ts
+#EXTINF:-1 tvg-id="betjams.us" tvg-name="BET Jams" tvg-logo="https://logo.m3uassets.com/betjams.png" group-title="US Entertainment",BET Jams
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325848.ts
+#EXTINF:-1 tvg-id="betsoul.us" tvg-name="BET Soul" tvg-logo="https://logo.m3uassets.com/betsoul.png" group-title="US Entertainment",BET Soul
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325850.ts
+#EXTINF:-1 tvg-id="dablnetworkllc.us" tvg-name="Dabl" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Dabl.png?raw=true" group-title="US Entertainment",Dabl
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1465505.ts
+#EXTINF:-1 tvg-id="bravo.us" tvg-name="Bravo" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Bravo.png?raw=true" group-title="US Entertainment",Bravo
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325779.ts
+#EXTINF:-1 tvg-id="cmt.us" tvg-name="CMT" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/CMT.png?raw=true" group-title="US Entertainment",CMT
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325831.ts
+#EXTINF:-1 tvg-id="fuse.us" tvg-name="Fuse" tvg-logo="https://logo.m3uassets.com/fuse.png" group-title="US Entertainment",Fuse
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325053.ts
+#EXTINF:-1 tvg-id="fusemusic.us" tvg-name="Fuse Music" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Fuse%20Music.png?raw=true" group-title="US Entertainment",Fuse Music
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325058.ts
+#EXTINF:-1 tvg-id="oxygen.us" tvg-name="Oxygen" tvg-logo="https://logo.m3uassets.com/oxygen.png" group-title="US Entertainment",Oxygen
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325812.ts
+#EXTINF:-1 tvg-id="motortrend.us" tvg-name="Motortrend" tvg-logo="https://logo.m3uassets.com/motortrend.png" group-title="US Entertainment",Motortrend
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325836.ts
+#EXTINF:-1 tvg-id="own.us" tvg-name="OWN" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/OWN.png?raw=true" group-title="US Entertainment",OWN
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325813.ts
+#EXTINF:-1 tvg-id="alwaysfunny.us" tvg-name="Always Funny" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/5EEC076F-D640-49C0-A621-09A30D247889/3-1x1.png/900" group-title="US Entertainment",Always Funny
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1123570.ts
+#EXTINF:-1 tvg-id="comedytv.us" tvg-name="Comedy TV" tvg-logo="https://logo.m3uassets.com/comedytv.png" group-title="US Entertainment",Comedy TV
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325909.ts
+#EXTINF:-1 tvg-id="comedydynamics.us" tvg-name="Comedy Dynamics" tvg-logo="https://logo.m3uassets.com/comedydynamics.png" group-title="US Entertainment",Comedy Dynamics
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1536866.ts
+#EXTINF:-1 tvg-id="laff.us" tvg-name="Laff Network" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Laff.png?raw=true" group-title="US Entertainment",Laff Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/624002.ts
+#EXTINF:-1 tvg-id="laffmore.us" tvg-name="Laff More" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Laff%20More!.png?raw=true" group-title="US Entertainment",Laff More
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1536664.ts
+#EXTINF:-1 tvg-id="gsn.us" tvg-name="Game Show Network" tvg-logo="https://logo.m3uassets.com/gsn.png" group-title="US Entertainment",Game Show Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325819.ts
+#EXTINF:-1 tvg-id="gameshowcentral.us" tvg-name="Game Show Central" tvg-logo="https://logo.m3uassets.com/gameshowcentral.png" group-title="US Entertainment",Game Show Central
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1548353.ts
+#EXTINF:-1 tvg-id="sundancetv.us" tvg-name="Sundance" tvg-logo="https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fwww.sundancetvglobal.com%2Fimages%2Flogo.png&f=1&nofb=1&ipt=fc7184f50cd71ef2c0c329b379e9c12e50112bbb5121a06e17702d12a6197038" group-title="US Entertainment",Sundance
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325805.ts
+#EXTINF:-1 tvg-id="reelzchannel.us" tvg-name="Reelz" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Reelz.png?raw=true" group-title="US Entertainment",Reelz
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325809.ts
+#EXTINF:-1 tvg-id="641290" tvg-name="Reelz Famous & Infamous" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fs13686.pcdn.co%2Fwp-content%2Fuploads%2F2022%2F10%2FFamInfam-300x225.png&f=1&nofb=1&ipt=046676924528cfe1993bd6393095ea90bf598235cb1f65ebf25cbba6e1c2f329" group-title="US Entertainment",Reelz Famous & Infamous
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1548306.ts
+#EXTINF:-1 tvg-id="investigationdiscovery.us" tvg-name="ID Investigation Discovery" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Investigation%20Discovery.png?raw=true" group-title="US Entertainment",ID Investigation Discovery
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325865.ts
+#EXTINF:-1 tvg-id="heroesandiconstv.us" tvg-name="Heroes & Icons" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Heroes%20and%20Icons.png?raw=truehttps://logo.m3uassets.com/heroesicons.png" group-title="US Entertainment",Heroes & Icons
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325918.ts
+#EXTINF:-1 tvg-id="ifc.us" tvg-name="IFC" tvg-logo="https://logo.m3uassets.com/ifc.png" group-title="US Entertainment",IFC
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325817.ts
+#EXTINF:-1 tvg-id="fyichannel.us" tvg-name="FYI" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/FYI.png?raw=true" group-title="US Entertainment",FYI
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325820.ts
+#EXTINF:-1 tvg-id="courttv.us" tvg-name="Court TV" tvg-logo="https://logo.m3uassets.com/courttv.png" group-title="US Entertainment",Court TV
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325916.ts
+#EXTINF:-1 tvg-id="hln.us" tvg-name="HLN" tvg-logo="https://logo.m3uassets.com/hln.png" group-title="US Entertainment",HLN
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325864.ts
+#EXTINF:-1 tvg-id="ion.us" tvg-name="ION Television" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Ion%20Television.png?raw=true" group-title="US Entertainment",ION Television
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1468062.ts
+#EXTINF:-1 tvg-id="ionmystery.us" tvg-name="Ion Mystery" tvg-logo="https://logo.m3uassets.com/ionmystery.png" group-title="US Entertainment",Ion Mystery
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1468061.ts
+#EXTINF:-1 tvg-id="crimeplusinvestigation.us" tvg-name="Crime & Investigation" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Crime%20and%20Investigation%20HD.png?raw=true" group-title="US Entertainment",Crime & Investigation
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325832.ts
+#EXTINF:-1 tvg-id="lifetime.us" tvg-name="Lifetime" tvg-logo="https://logo.m3uassets.com/lifetime.png" group-title="US Entertainment",Lifetime
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325815.ts
+#EXTINF:-1 tvg-id="lifetimemovienetwork.us" tvg-name="Lifetime Movie Network" tvg-logo="https://logo.m3uassets.com/lifetimemovienetwork.png" group-title="US Entertainment",Lifetime Movie Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325788.ts
+#EXTINF:-1 tvg-id="grit.us" tvg-name="Grit" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.ibb.co%2FGPfJtVJ%2FGRIT.png&f=1&nofb=1&ipt=40031fe1a9b6e45caea6cd50e45ce4dbea706cc463d9f4fafbc9eeec6bd62ec5" group-title="US Entertainment",Grit
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325863.ts
+#EXTINF:-1 tvg-id="gritxtra.us" tvg-name="Grit Xtra" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.grittv.com%2Fstatic%2Fmedia%2Fgritextra-logo.761a2d9adf0845c119f0.png&f=1&nofb=1&ipt=172949c9b6cb838a32877e167cfef78020b84c3919a563e3390193bcccee56a3" group-title="US Entertainment",Grit Xtra
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1536733.ts
+#EXTINF:-1 tvg-id="turnerclassicmovies.us" tvg-name="TCM" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/TCM%20HD.png?raw=true" group-title="US Entertainment",TCM
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325841.ts
+#EXTINF:-1 tvg-id="victorychannel.us" tvg-name="The Victory Channel" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.govictory.com%2Fwp-content%2Fuploads%2F2019%2F11%2FVictory-Channel-Blue.png&f=1&nofb=1&ipt=90f9eb4539d1d59c30462cb98ab4fcc3ee19027514d0b9911d923a837be286a6" group-title="US Entertainment",The Victory Channel
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/668549.ts
+#EXTINF:-1 tvg-id="pureflixtv.us" tvg-name="Pure Flix TV" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.pureflix.com%2Fhs-fs%2Fhubfs%2Fawareness-content%2Fbrand-page%2FPureflix-Logo-2023.png%3Fwidth%3D450%26height%3D117%26name%3DPureflix-Logo-2023.png&f=1&nofb=1&ipt=fe1bc937c84d10edb06ae4e0107ffb729cd1f3df04f20e55cf57ae7d8c7cf007" group-title="US Entertainment",Pure Flix TV
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1536502.ts
+#EXTINF:-1 tvg-id="tnt.us" tvg-name="Tnt" tvg-logo="https://logo.m3uassets.com/tnt.png" group-title="US Entertainment",TNT
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/716522.ts
+#EXTINF:-1 tvg-id="hbo.us" tvg-name="HBO" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/HBO.png?raw=true" group-title="US Movies",HBO
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325973.ts
+#EXTINF:-1 tvg-id="hbowest.us" tvg-name="HBO West" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/HBO.png?raw=true" group-title="US Movies",HBO West
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325990.ts
+#EXTINF:-1 tvg-id="hbohits.us" tvg-name="HBO Hits" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/HBO%20Hits.png?raw=true" group-title="US Movies",HBO Hits
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325976.ts
+#EXTINF:-1 tvg-id="hbocomedy.us" tvg-name="HBO Comedy" tvg-logo="https://logo.m3uassets.com/hbocomedy.png" group-title="US Movies",HBO Comedy
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325975.ts
+#EXTINF:-1 tvg-id="hbodrama.us" tvg-name="HBO Drama" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/HBO%20Drama.png?raw=true" group-title="US Movies",HBO Drama
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325972.ts
+#EXTINF:-1 tvg-id="hbozone.us" tvg-name="HBO Movies" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/HBO%20Movies.png?raw=true" group-title="US Movies",HBO Movies
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325971.ts
+#EXTINF:-1 tvg-id="showtime.us" tvg-name="Showtime" tvg-logo="https://logo.m3uassets.com/showtime.png" group-title="US Movies",Showtime
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325965.ts
+#EXTINF:-1 tvg-id="showtime2west.us" tvg-name="Showtime 2" tvg-logo="https://logo.m3uassets.com/showtime2.png" group-title="US Movies",Showtime 2
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325966.ts
+#EXTINF:-1 tvg-id="showtimefamily.us" tvg-name="Showtime Family Zone" tvg-logo="https://logo.m3uassets.com/showtimefamilyzone.png" group-title="US Movies",Showtime Family Zone
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325992.ts
+#EXTINF:-1 tvg-id="showtimeextreme.us" tvg-name="Showtime Extreme" tvg-logo="https://logo.m3uassets.com/showtimeextreme.png" group-title="US Movies",Showtime Extreme
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325991.ts
+#EXTINF:-1 tvg-id="showtimenext.us" tvg-name="Showtime Next" tvg-logo="https://logo.m3uassets.com/showtimenext.png" group-title="US Movies",Showtime Next
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325997.ts
+#EXTINF:-1 tvg-id="showtimeshowcase.us" tvg-name="Showtime Showcase" tvg-logo="https://logo.m3uassets.com/showtimeshowcase.png" group-title="US Movies",Showtime Showcase
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325963.ts
+#EXTINF:-1 tvg-id="showtimewomen.us" tvg-name="Showtime Women" tvg-logo="https://logo.m3uassets.com/showtimewomen.png" group-title="US Movies",Showtime Women
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325996.ts
+#EXTINF:-1 tvg-id="shoxbetwest.us" tvg-name="SHOxBET" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic0.srcdn.com%2Fwordpress%2Fwp-content%2Fuploads%2F2025%2F05%2Fshoxbet-1200-x-674-network-logo.png%3Fw%3D1200%26h%3D675%26fit%3Dcrop&f=1&nofb=1&ipt=bf0ceb594db35f257db42396113e437144ab8f8829fdcd32ff0cc1737e50755d" group-title="US Movies",SHOxBET
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325932.ts
+#EXTINF:-1 tvg-id="starz.us" tvg-name="Starz" tvg-logo="https://logo.m3uassets.com/starz.png" group-title="US Movies",Starz
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325957.ts
+#EXTINF:-1 tvg-id="starzwest.us" tvg-name="Starz West" tvg-logo="https://logo.m3uassets.com/starz.png" group-title="US Movies",Starz West
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325945.ts
+#EXTINF:-1 tvg-id="starzkids&family.us" tvg-name="Starz Kids & Family" tvg-logo="https://logo.m3uassets.com/starzkidsandfamily.png" group-title="US Movies",Starz Kids & Family
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325946.ts
+#EXTINF:-1 tvg-id="starzedge.us" tvg-name="Starz Edge" tvg-logo="https://logo.m3uassets.com/starzedge.png" group-title="US Movies",Starz Edge
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325956.ts
+#EXTINF:-1 tvg-id="starzcomedy.us" tvg-name="Starz Comedy" tvg-logo="https://logo.m3uassets.com/starzcomedy.png" group-title="US Movies",Starz Comedy
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325958.ts
+#EXTINF:-1 tvg-id="starzcinema.us" tvg-name="Starz Cinema" tvg-logo="https://logo.m3uassets.com/starzcinema.png" group-title="US Movies",Starz Cinema
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325959.ts
+#EXTINF:-1 tvg-id="starzinblack.us" tvg-name="Starz In Black" tvg-logo="https://logo.m3uassets.com/starzblack.png" group-title="US Movies",Starz In Black
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325961.ts
+#EXTINF:-1 tvg-id="starzencore.us" tvg-name="Starz Encore" tvg-logo="https://logo.m3uassets.com/starzencorewest.png" group-title="US Movies",Starz Encore
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325950.ts
+#EXTINF:-1 tvg-id="starzencorewest.us" tvg-name="Starz Encore West" tvg-logo="https://logo.m3uassets.com/starzencorewest.png" group-title="US Movies",Starz Encore West
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325949.ts
+#EXTINF:-1 tvg-id="starzencoreaction.us" tvg-name="Starz Encore Action" tvg-logo="https://logo.m3uassets.com/starzencoreaction.png" group-title="US Movies",Starz Encore Action
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325955.ts
+#EXTINF:-1 tvg-id="starzencoreblack.us" tvg-name="Starz Encore Black" tvg-logo="https://logo.m3uassets.com/starzencoreblack.png" group-title="US Movies",Starz Encore Black
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325954.ts
+#EXTINF:-1 tvg-id="starzencoreclassic.us" tvg-name="Starz Encore Classic" tvg-logo="https://logo.m3uassets.com/starzencoreclassic.png" group-title="US Movies",Starz Encore Classic
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325953.ts
+#EXTINF:-1 tvg-id="starzencorefamily.us" tvg-name="Starz Encore Family" tvg-logo="https://logo.m3uassets.com/starzencorefamily.png" group-title="US Movies",Starz Encore Family
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325948.ts
+#EXTINF:-1 tvg-id="starzencorewesterns.us" tvg-name="Starz Encore Westerns" tvg-logo="https://logo.m3uassets.com/starzencorewesterns.png" group-title="US Movies",Starz Encore Westerns
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325994.ts
+#EXTINF:-1 tvg-id="cinemax.us" tvg-name="Cinemax" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Cinemax%20HD.png?raw=true" group-title="US Movies",Cinemax
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325982.ts
+#EXTINF:-1 tvg-id="cinemaxwest.us" tvg-name="Cinemax West" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Cinemax%20HD.png?raw=true" group-title="US Movies",Cinemax West
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325978.ts
+#EXTINF:-1 tvg-id="cinemaxclassics.us" tvg-name="Cinemax Classics" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Cinemax%20Classics.png?raw=true" group-title="US Movies",Cinemax Classics
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/436158.ts
+#EXTINF:-1 tvg-id="cinemaxaction.us" tvg-name="Cinemax Action" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Cinemax%20Action.png?raw=true" group-title="US Movies",Cinemax Action
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325983.ts
+#EXTINF:-1 tvg-id="cinemaxhits.us" tvg-name="Cinemax Hits" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Cinemax%20Hits.png?raw=true" group-title="US Movies",Cinemax Hits
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325970.ts
+#EXTINF:-1 tvg-id="mgmplus.us" tvg-name="MGM+" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MGM+.png?raw=true" group-title="US Movies",MGM+
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325977.ts
+#EXTINF:-1 tvg-id="mgmplushits.us" tvg-name="MGM+ Hits" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MGM+%20Hits.png?raw=true" group-title="US Movies",MGM+ Hits
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325985.ts
+#EXTINF:-1 tvg-id="mgmplusdrivein.us" tvg-name="MGM+ Drive-In" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MGM+%20Drive-In.png?raw=true" group-title="US Movies",MGM+ Drive-In
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325987.ts
+#EXTINF:-1 tvg-id="mgmplusmarquee.us" tvg-name="MGM+ Marquee" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MGM+%20Marquee.png?raw=true" group-title="US Movies",MGM+ Marquee
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325986.ts
+#EXTINF:-1 tvg-id="fxmovies.us" tvg-name="FX Movie Channel" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/FX%20Movie%20Channel%20HD.png?raw=true" group-title="US Movies",FX Movie Channel
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/436160.ts
+#EXTINF:-1 tvg-id="screenpix.us" tvg-name="Screenpix" tvg-logo="https://logo.m3uassets.com/screenpix.png" group-title="US Movies",Screenpix
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1536466.ts
+#EXTINF:-1 tvg-id="screenpixvoices.us" tvg-name="Screenpix Voices" tvg-logo="https://logo.m3uassets.com/screenpixvoices.png" group-title="US Movies",Screenpix Voices
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1536465.ts
+#EXTINF:-1 tvg-id="screenpixwesterns.us" tvg-name="Screenpix Westerns" tvg-logo="https://logo.m3uassets.com/screenpixwesterns.png" group-title="US Movies",Screenpix Westerns
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1536464.ts
+#EXTINF:-1 tvg-id="amazonmovies.us" tvg-name="Amazon Movies" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Prime%20Video.png?raw=true" group-title="US Movies",Amazon Movies
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1536998.ts
+#EXTINF:-1 tvg-id="movies.us" tvg-name="The Movies" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fgraficsea.com%2Fwp-content%2Fuploads%2F2021%2F12%2FMovies-logo-.png&f=1&nofb=1&ipt=af9786464e592385bcfa2cee3edaf8e645c85ae7fc35450980f1185e6cf0206b" group-title="US Movies",The Movies
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1536602.ts
+#EXTINF:-1 tvg-id="movieplex.us" tvg-name="Movieplex" tvg-logo="https://logo.m3uassets.com/movieplex.png" group-title="US Movies",Movieplex
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325968.ts
+#EXTINF:-1 tvg-id="sonymoviechannel.us" tvg-name="Sony Movie Channel" tvg-logo="https://logo.m3uassets.com/sonymoviechannel.png" group-title="US Movies",Sony Movie Channel
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325988.ts
+#EXTINF:-1 tvg-id="themoviechannel.us" tvg-name="The Movie Channel" tvg-logo="https://logo.m3uassets.com/themoviechannel.png" group-title="US Movies",The Movie Channel
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325993.ts
+#EXTINF:-1 tvg-id="dummy-12233" tvg-name="Adam Sandler Movies" tvg-logo="https://vectorseek.com/wp-content/uploads/2023/08/Happy-Madison-Logo-Vector.svg-.png" group-title="US Movies",Adam Sandler Movies
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1013501.ts
+#EXTINF:-1 tvg-id="dummy-673623" tvg-name="Sports Movies" tvg-logo="https://pnclogosofficial.s3.us-west-2.amazonaws.com/2017/02/12130054/The-9Best-Sports-Logo-Designs-in-History-1.png" group-title="US Movies",Sports Movies
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/485172.ts
+#EXTINF:-1 tvg-id="disneychannel.us" tvg-name="Disney Channel" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Disney%20Channel%20HD.png?raw=true" group-title="US Kids",Disney Channel
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/7258.ts
+#EXTINF:-1 tvg-id="disneychannelwest.us" tvg-name="Disney Channel (West)" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Disney%20Channel%20HD.png?raw=true" group-title="US Kids",Disney Channel (West)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/324982.ts
+#EXTINF:-1 tvg-id="disneyxd.us" tvg-name="Disney XD" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Disney%20XD%20HD.png?raw=true" group-title="US Kids",Disney XD
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/7260.ts
+#EXTINF:-1 tvg-id="disneyjuniorwest.us" tvg-name="Disney Jr" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Disney%20Junior%20HD.png?raw=true" group-title="US Kids",Disney Jr
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/324983.ts
+#EXTINF:-1 tvg-id="dummy-977376" tvg-name="Bluey 24/7" tvg-logo="https://github.com/K-yzu/Logos/blob/main/MISC/Bluey.png?raw=true" group-title="US Kids",Bluey 24/7
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/696265.ts
+#EXTINF:-1 tvg-id="freeform.us" tvg-name="Freeform" tvg-logo="https://logo.m3uassets.com/freeform.png" group-title="US Kids",Freeform
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1205661.ts
+#EXTINF:-1 tvg-id="freeformwest.us" tvg-name="Freeform (West)" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Freeform%20West.png?raw=true" group-title="US Kids",Freeform (West)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325858.ts
+#EXTINF:-1 tvg-id="pbskids.us" tvg-name="PBS Kids" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/PBS%20Kids.png?raw=true" group-title="US Kids",PBS Kids
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/324978.ts
+#EXTINF:-1 tvg-id="3abndaretodream.us" tvg-name="3abn Kids Network" tvg-logo="https://logo.m3uassets.com/3abnkidsnetwork.png" group-title="US Kids",3abn Kids Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/324986.ts
+#EXTINF:-1 tvg-id="nickelodeon.us" tvg-name="Nickelodeon" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Nickelodeon%20HD.png?raw=true" group-title="US Kids",Nickelodeon
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/7336.ts
+#EXTINF:-1 tvg-id="nickjr.us" tvg-name="Nick Jr" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Nick%20Jr%20HD.png?raw=true" group-title="US Kids",Nick Jr
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/7334.ts
+#EXTINF:-1 tvg-id="teennick.us" tvg-name="Teen Nick" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/TeenNick.png?raw=true" group-title="US Kids",Teen Nick
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/325879.ts
+#EXTINF:-1 tvg-id="nicktoons.us" tvg-name="Nick Toons" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Nicktoons.png?raw=true" group-title="US Kids",Nick Toons
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/7335.ts
+#EXTINF:-1 tvg-id="boomerang.us" tvg-name="Boomerang" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Boomerang%20HD.png?raw=true" group-title="US Kids",Boomerang
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/7234.ts
+#EXTINF:-1 tvg-id="babyfirst.us" tvg-name="Baby First" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Baby%20First%20TV.png?raw=true" group-title="US Kids",Baby First
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/324979.ts
+#EXTINF:-1 tvg-id="babytv.us" tvg-name="Baby TV (USA)" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/BabyTV.png?raw=true" group-title="US Kids",Baby TV (USA)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1520011.ts
+#EXTINF:-1 tvg-id="MeTV.Toons.us2" tvg-name="MeTV Toons" tvg-logo="https://logo.m3uassets.com/metvtoons.png" group-title="US Kids",MeTV Toons
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1015278.ts
+#EXTINF:-1 tvg-id="nflnetwork.us" tvg-name="NFL Network" tvg-logo="https://logo.m3uassets.com/nflnetwork.png" group-title="NFL Sunday Ticket",NFL Network
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1568687.ts
+#EXTINF:-1 tvg-id="nflnetwork.us" tvg-name="NFL Network (Backup)" tvg-logo="https://logo.m3uassets.com/nflnetwork.png" group-title="NFL Sunday Ticket",NFL Network (Backup)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1031378.ts
+#EXTINF:-1 tvg-id="wnbcdt.us" tvg-name="Sunday Night Football [NBC]" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/Sunday%20Night%20Football%20NBC.png?raw=true" group-title="NFL Sunday Ticket",Sunday Night Football [NBC]
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1820347.ts
+#EXTINF:-1 tvg-id="netflix.gr" tvg-name="Netflix NFL Games" tvg-logo="https://github.com/K-yzu/Logos/blob/main/STREAMING%20SERVICES/Netflix%20N.png?raw=true" group-title="NFL Sunday Ticket",Netflix NFL Games
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1831593.ts
+#EXTINF:-1 tvg-id="local.gr" tvg-name="Arizona Cardinals" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NFL%20Teams/NFC/Arizona%20Cardinals.png?raw=true" group-title="NFL Sunday Ticket",Arizona Cardinals
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1025990.ts
+#EXTINF:-1 tvg-id="ksaz.us" tvg-name="FOX (Phoenix)" tvg-logo="https://logo.m3uassets.com/phoenixfox10.png" group-title="NFL Sunday Ticket",FOX (Phoenix)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429493.ts
+#EXTINF:-1 tvg-id="kpho.us" tvg-name="CBS (Phoenix)" tvg-logo="https://logo.m3uassets.com/cbs5kpho.png" group-title="NFL Sunday Ticket",CBS (Phoenix)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429985.ts
+#EXTINF:-1 tvg-id="waga.us" tvg-name="FOX (Atlanta)" tvg-logo="https://logo.m3uassets.com/atlantafox5.png" group-title="NFL Sunday Ticket",FOX (Atlanta)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429405.ts
+#EXTINF:-1 tvg-id="wupadt.us" tvg-name="CBS (Atlanta)" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/CBS/CBS%20News%20-%20Atlanta.png?raw=true" group-title="NFL Sunday Ticket",CBS (Atlanta)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429921.ts
+#EXTINF:-1 tvg-id="wbff.us" tvg-name="FOX (Baltimore)" tvg-logo="https://www.openthebooks.com/assets/1/6/Fox45.png" group-title="NFL Sunday Ticket",FOX (Baltimore)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429503.ts
+#EXTINF:-1 tvg-id="wjz.us" tvg-name="CBS (Baltimore)" tvg-logo="https://logo.m3uassets.com/baltimorecbs13.png" group-title="NFL Sunday Ticket",CBS (Baltimore)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/430079.ts
+#EXTINF:-1 tvg-id="fox29wutvbuffalo.us" tvg-name="FOX (Buffalo)" tvg-logo="https://logo.m3uassets.com/fox29.png" group-title="NFL Sunday Ticket",FOX (Buffalo)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429317.ts
+#EXTINF:-1 tvg-id="cbs4wivbbuffalo.us" tvg-name="CBS (Buffalo)" tvg-logo="https://logo.m3uassets.com/cbs4kcnc.png" group-title="NFL Sunday Ticket",CBS (Buffalo)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/430013.ts
+#EXTINF:-1 tvg-id="wjzydt.us" tvg-name="FOX (Charlotte)" tvg-logo="https://logo.m3uassets.com/foxwjzy.png" group-title="NFL Sunday Ticket",FOX (Charlotte)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429310.ts
+#EXTINF:-1 tvg-id="wbtv.us" tvg-name="CBS (Charlotte)" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/CBS/CBS%203%20-%20WBTV.png?raw=true" group-title="NFL Sunday Ticket",CBS (Charlotte)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/430034.ts
+#EXTINF:-1 tvg-id="wfld.us" tvg-name="FOX (Chicago)" tvg-logo="https://logo.m3uassets.com/fox32chicago.png" group-title="NFL Sunday Ticket",FOX (Chicago)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429437.ts
+#EXTINF:-1 tvg-id="wbbm.us" tvg-name="CBS (Chicago)" tvg-logo="https://logo.m3uassets.com/cbslosangeles.png" group-title="NFL Sunday Ticket",CBS (Chicago)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/430052.ts
+#EXTINF:-1 tvg-id="foxwxixcincinnaty.us" tvg-name="FOX (Cincinnati)" tvg-logo="https://logo.m3uassets.com/fox19.png" group-title="NFL Sunday Ticket",FOX (Cincinnati)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429321.ts
+#EXTINF:-1 tvg-id="wkrcdt.us" tvg-name="CBS (Cincinnati)" tvg-logo="https://cdnimg.spectrum.net/imageserver/image/default?providerId=CBSHD&productId=PTOD&sourceType=colorHybrid" group-title="NFL Sunday Ticket",CBS (Cincinnati)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/430091.ts
+#EXTINF:-1 tvg-id="fox8wjwcleveland.us" tvg-name="FOX (Cleveland)" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fd2c0db5b8fb27c1c9887-9b32efc83a6b298bb22e7a1df0837426.ssl.cf2.rackcdn.com%2F9958605-drive-download-20220825t183118z-300x300.png&f=1&nofb=1&ipt=3698c4f533f534b4d9f81158f44ceb3748c11eb46177234c50af9733dedaa62c" group-title="NFL Sunday Ticket",FOX (Cleveland)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429373.ts
+#EXTINF:-1 tvg-id="woio.us" tvg-name="CBS (Cleveland)" tvg-logo="https://cdnimg.spectrum.net/imageserver/image/default?providerId=CBSHD&productId=PTOD&sourceType=colorHybrid" group-title="NFL Sunday Ticket",CBS (Cleveland)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/585495.ts
+#EXTINF:-1 tvg-id="kdfw.us" tvg-name="FOX (Dallas)" tvg-logo="https://logo.m3uassets.com/dallasfox4.png" group-title="NFL Sunday Ticket",FOX (Dallas)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429427.ts
+#EXTINF:-1 tvg-id="khou.us" tvg-name="CBS (Houston)" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/KHOU.png?raw=true" group-title="NFL Sunday Ticket",CBS (Houston)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/430108.ts
+#EXTINF:-1 tvg-id="kdvr.us" tvg-name="FOX (Denver)" tvg-logo="https://logo.m3uassets.com/denverfox31.png" group-title="NFL Sunday Ticket",FOX (Denver)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429439.ts
+#EXTINF:-1 tvg-id="kcnc.us" tvg-name="CBS (Denver)" tvg-logo="https://logo.m3uassets.com/cbs4kcnc.png" group-title="NFL Sunday Ticket",CBS (Denver)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/430012.ts
+#EXTINF:-1 tvg-id="wjbk.us" tvg-name="FOX (Detroit)" tvg-logo="https://logo.m3uassets.com/detroitfox2.png" group-title="NFL Sunday Ticket",FOX (Detroit)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429465.ts
+#EXTINF:-1 tvg-id="wwj.us" tvg-name="CBS (Detroit)" tvg-logo="https://logo.m3uassets.com/detroitcbs62.png" group-title="NFL Sunday Ticket",CBS (Detroit)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429965.ts
+#EXTINF:-1 tvg-id="wluk.us" tvg-name="FOX (Green Bay)" tvg-logo="https://www.wi-broadcasters.org/wp-content/uploads/WLUK-TV.png" group-title="NFL Sunday Ticket",FOX (Green Bay)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429496.ts
+#EXTINF:-1 tvg-id="wfrv.us" tvg-name="CBS (Green Bay)" tvg-logo="https://logo.m3uassets.com/cbs5kpho.png" group-title="NFL Sunday Ticket",CBS (Green Bay)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429981.ts
+#EXTINF:-1 tvg-id="kriv.us" tvg-name="FOX (Houston)" tvg-logo="https://logo.m3uassets.com/houstonfox26.png" group-title="NFL Sunday Ticket",FOX (Houston)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429450.ts
+#EXTINF:-1 tvg-id="wxin.us" tvg-name="FOX (Indianapolis)" tvg-logo="https://logo.m3uassets.com/indianapolisfox59.png" group-title="NFL Sunday Ticket",FOX (Indianapolis)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429389.ts
+#EXTINF:-1 tvg-id="wttv.us" tvg-name="CBS (Indianapolis)" tvg-logo="https://logo.m3uassets.com/cbs4kcnc.png" group-title="NFL Sunday Ticket",CBS (Indianapolis)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/430002.ts
+#EXTINF:-1 tvg-id="wfox.us" tvg-name="FOX (Jacksonville)" tvg-logo="https://logo.m3uassets.com/jacksonvillefox30.png" group-title="NFL Sunday Ticket",FOX (Jacksonville)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429440.ts
+#EXTINF:-1 tvg-id="wjax.us" tvg-name="CBS (Jacksonville)" tvg-logo="https://logo.m3uassets.com/jacksonvillecbs47.png" group-title="NFL Sunday Ticket",CBS (Jacksonville)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429992.ts
+#EXTINF:-1 tvg-id="wdaf.us" tvg-name="FOX (Kansas City)" tvg-logo="https://logo.m3uassets.com/fox4kansascity.png" group-title="NFL Sunday Ticket",FOX (Kansas City)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429426.ts
+#EXTINF:-1 tvg-id="kctv.us" tvg-name="CBS (Kansas City)" tvg-logo="https://logo.m3uassets.com/cbskansascitymo.png" group-title="NFL Sunday Ticket",CBS (Kansas City)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429990.ts
+#EXTINF:-1 tvg-id="kvvudt.us" tvg-name="FOX (Las Vegas)" tvg-logo="https://logo.m3uassets.com/fox.png" group-title="NFL Sunday Ticket",FOX (Las Vegas)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429332.ts
+#EXTINF:-1 tvg-id="klas.us" tvg-name="CBS (Las Vegas)" tvg-logo="https://logo.m3uassets.com/cbs8kfmb.png" group-title="NFL Sunday Ticket",CBS (Las Vegas)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429952.ts
+#EXTINF:-1 tvg-id="foxkttvwest.us" tvg-name="FOX (Los Angeles)" tvg-logo="https://logo.m3uassets.com/losangelesfox11.png" group-title="NFL Sunday Ticket",FOX (Los Angeles)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429489.ts
+#EXTINF:-1 tvg-id="kcbsdt.us" tvg-name="CBS (Los Angeles)" tvg-logo="https://logo.m3uassets.com/cbslosangeles.png" group-title="NFL Sunday Ticket",CBS (Los Angeles)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/430060.ts
+#EXTINF:-1 tvg-id="wsvn.us" tvg-name="FOX (Miami)" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmods.org%2Fwp-content%2Fuploads%2F2023%2F02%2FWSVN.png&f=1&nofb=1&ipt=e3df5949b250c387f1f2b0f9af04d56d643fb8be6b03f45a9606aa8e4f31d5b8" group-title="NFL Sunday Ticket",FOX (Miami)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/654917.ts
+#EXTINF:-1 tvg-id="cbs4wformiami.us" tvg-name="CBS (Miami)" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/CBS/CBS%204%20-%20WFOR.png?raw=true" group-title="NFL Sunday Ticket",CBS (Miami)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/654914.ts
+#EXTINF:-1 tvg-id="kmsp.us" tvg-name="FOX (Minneapolis)" tvg-logo="https://logo.m3uassets.com/minneapolisfox9.png" group-title="NFL Sunday Ticket",FOX (Minneapolis)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429371.ts
+#EXTINF:-1 tvg-id="wcco.us" tvg-name="CBS (Minneapolis)" tvg-logo="https://logo.m3uassets.com/cbs4kcnc.png" group-title="NFL Sunday Ticket",CBS (Minneapolis)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/430005.ts
+#EXTINF:-1 tvg-id="wfxt.us" tvg-name="FOX (Boston)" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/WFXT.png?raw=true" group-title="NFL Sunday Ticket",FOX (Boston)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429454.ts
+#EXTINF:-1 tvg-id="wbzdt.us" tvg-name="CBS (Boston)" tvg-logo="https://cdnimg.spectrum.net/imageserver/image/default?providerId=CBSHD&productId=PTOD&sourceType=colorHybrid" group-title="NFL Sunday Ticket",CBS (Boston)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/430007.ts
+#EXTINF:-1 tvg-id="wvue.us" tvg-name="FOX (New Orleans)" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US2/WVUE-DT.png?raw=true" group-title="NFL Sunday Ticket",FOX (New Orleans)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429372.ts
+#EXTINF:-1 tvg-id="wwl.us" tvg-name="CBS (New Orleans)" tvg-logo="https://logo.m3uassets.com/cbs4kcnc.png" group-title="NFL Sunday Ticket",CBS (New Orleans)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/430000.ts
+#EXTINF:-1 tvg-id="wxxa.us" tvg-name="FOX (Albany)" tvg-logo="https://logo.m3uassets.com/fox23albanynywxxa.png" group-title="NFL Sunday Ticket",FOX (Albany)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429459.ts
+#EXTINF:-1 tvg-id="wrgb.us" tvg-name="CBS (Albany)" tvg-logo="https://logo.m3uassets.com/cbsalbanyny.png" group-title="NFL Sunday Ticket",CBS (Albany)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429967.ts
+#EXTINF:-1 tvg-id="wnyw.us" tvg-name="FOX (New York City)" tvg-logo="https://logo.m3uassets.com/newyorkfox5.png" group-title="NFL Sunday Ticket",FOX (New York City)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429404.ts
+#EXTINF:-1 tvg-id="wcbs.us" tvg-name="CBS (New York City)" tvg-logo="https://logo.m3uassets.com/cbslosangeles.png" group-title="NFL Sunday Ticket",CBS (New York City)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429909.ts
+#EXTINF:-1 tvg-id="wtxf.us" tvg-name="FOX (Philadelphia)" tvg-logo="https://logo.m3uassets.com/fox29philadelphia.png" group-title="NFL Sunday Ticket",FOX (Philadelphia)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429441.ts
+#EXTINF:-1 tvg-id="kyw.us" tvg-name="CBS (Philadelphia)" tvg-logo="https://logo.m3uassets.com/cbs3kyw.png" group-title="NFL Sunday Ticket",CBS (Philadelphia)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/430035.ts
+#EXTINF:-1 tvg-id="wpgh.us" tvg-name="FOX (Pittsburgh)" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic.wikia.nocookie.net%2Flogo-timeline%2Fimages%2F7%2F70%2FWPGH_(1995).png%2Frevision%2Flatest%3Fcb%3D20200918001611&f=1&nofb=1&ipt=e9a8e34006bf593a908ab5e2ed079bfe3b38882106efeca1e3a83c1523035fcb" group-title="NFL Sunday Ticket",FOX (Pittsburgh)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429398.ts
+#EXTINF:-1 tvg-id="kdka.us" tvg-name="CBS (Pittsburgh)" tvg-logo="https://logo.m3uassets.com/cbslosangeles.png" group-title="NFL Sunday Ticket",CBS (Pittsburgh)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/430059.ts
+#EXTINF:-1 tvg-id="ktvu.us" tvg-name="FOX (San Francisco)" tvg-logo="https://logo.m3uassets.com/fox.png" group-title="NFL Sunday Ticket",FOX (San Francisco)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429335.ts
+#EXTINF:-1 tvg-id="kpix.us" tvg-name="CBS (San Francisco)" tvg-logo="https://logo.m3uassets.com/cbs5kpho.png" group-title="NFL Sunday Ticket",CBS (San Francisco)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429984.ts
+#EXTINF:-1 tvg-id="fox13kzjoseattle.us" tvg-name="FOX (Seattle)" tvg-logo="https://logo.m3uassets.com/fox.png" group-title="NFL Sunday Ticket",FOX (Seattle)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429323.ts
+#EXTINF:-1 tvg-id="kiro.us" tvg-name="CBS (Seattle)" tvg-logo="https://logo.m3uassets.com/cbs7kosa.png" group-title="NFL Sunday Ticket",CBS (Seattle)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429962.ts
+#EXTINF:-1 tvg-id="wtvt.us" tvg-name="FOX (Tampa)" tvg-logo="https://logo.m3uassets.com/fox.png" group-title="NFL Sunday Ticket",FOX (Tampa)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429481.ts
+#EXTINF:-1 tvg-id="wtsp.us" tvg-name="CBS (Tampa)" tvg-logo="https://logo.m3uassets.com/cbstampafl.png" group-title="NFL Sunday Ticket",CBS (Tampa)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/534012.ts
+#EXTINF:-1 tvg-id="wztv.us" tvg-name="FOX (Nashville)" tvg-logo="https://logo.m3uassets.com/nashvillefox17.png" group-title="NFL Sunday Ticket",FOX (Nashville)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429471.ts
+#EXTINF:-1 tvg-id="wtvf.us" tvg-name="CBS (Nashville)" tvg-logo="https://logo.m3uassets.com/cbs5kpho.png" group-title="NFL Sunday Ticket",CBS (Nashville)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429978.ts
+#EXTINF:-1 tvg-id="fox5wdcapluswashingtondc.us" tvg-name="FOX (Washington DC)" tvg-logo="https://logo.m3uassets.com/fox.png" group-title="NFL Sunday Ticket",FOX (Washington DC)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429331.ts
+#EXTINF:-1 tvg-id="wusa.us" tvg-name="CBS (Washington DC)" tvg-logo="https://cdnimg.spectrum.net/imageserver/image/default?providerId=CBSHD&productId=PTOD&sourceType=colorHybrid" group-title="NFL Sunday Ticket",CBS (Washington DC)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/429941.ts
+#EXTINF:-1 tvg-id="AtlantaHawks.nba" tvg-name="Atlanta Hawks" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Eastern/Atlanta%20Hawks.png?raw=true" group-title="NBA League Pass",Atlanta Hawks
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633411.ts
+#EXTINF:-1 tvg-id="BostonCeltics.nba" tvg-name="Boston Celtics" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Eastern/Boston%20Celtics.png?raw=true" group-title="NBA League Pass",Boston Celtics
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633409.ts
+#EXTINF:-1 tvg-id="BrooklynNets.nba" tvg-name="Brooklyn Nets" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Eastern/Brooklyn%20Nets.png?raw=true" group-title="NBA League Pass",Brooklyn Nets
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633407.ts
+#EXTINF:-1 tvg-id="CharlotteHornets.nba" tvg-name="Charlotte Hornets" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Eastern/Charlotte%20Hornets.png?raw=true" group-title="NBA League Pass",Charlotte Hornets
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633405.ts
+#EXTINF:-1 tvg-id="ChicagoBulls.nba" tvg-name="Chicago Bulls" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Eastern/Chicago%20Bulls.png?raw=true" group-title="NBA League Pass",Chicago Bulls
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633403.ts
+#EXTINF:-1 tvg-id="ClevelandCavaliers.nba" tvg-name="Cleveland Cavaliers" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Eastern/Cleveland%20Cavaliers.png?raw=true" group-title="NBA League Pass",Cleveland Cavaliers
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633401.ts
+#EXTINF:-1 tvg-id="DallasMavericks.nba" tvg-name="Dallas Mavericks" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Western/Dallas%20Mavericks.png?raw=true" group-title="NBA League Pass",Dallas Mavericks
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633399.ts
+#EXTINF:-1 tvg-id="DenverNuggets.nba" tvg-name="Denver Nuggets" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Western/Denver%20Nuggets.png?raw=true" group-title="NBA League Pass",Denver Nuggets
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633397.ts
+#EXTINF:-1 tvg-id="DetroitPistons.nba" tvg-name="Detroit Pistons" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Eastern/Detroit%20Pistons.png?raw=true" group-title="NBA League Pass",Detroit Pistons
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633395.ts
+#EXTINF:-1 tvg-id="GoldenStateWarriors.nba" tvg-name="Golden State Warriors" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Western/Golden%20State%20Warriors.png?raw=true" group-title="NBA League Pass",Golden State Warriors
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633393.ts
+#EXTINF:-1 tvg-id="HoustonRockets.nba" tvg-name="Houston Rockets" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Western/Houston%20Rockets.png?raw=true" group-title="NBA League Pass",Houston Rockets
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633391.ts
+#EXTINF:-1 tvg-id="IndianaPacers.nba" tvg-name="Indiana Pacers" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Eastern/Indiana%20Pacers.png?raw=true" group-title="NBA League Pass",Indiana Pacers
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633389.ts
+#EXTINF:-1 tvg-id="LosAngelesLakers.nba" tvg-name="Los Angeles Clippers" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Western/Los%20Angeles%20Clippers.png?raw=true" group-title="NBA League Pass",Los Angeles Clippers
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633377.ts
+#EXTINF:-1 tvg-id="LosAngelesLakers.nba" tvg-name="Los Angeles Lakers" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Western/Los%20Angeles%20Lakers.png?raw=true" group-title="NBA League Pass",Los Angeles Lakers
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633375.ts
+#EXTINF:-1 tvg-id="MemphisGrizzlies.nba" tvg-name="Memphis Grizzlies" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Western/Memphis%20Grizzlies.png?raw=true" group-title="NBA League Pass",Memphis Grizzlies
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633373.ts
+#EXTINF:-1 tvg-id="MiamiHeat.nba" tvg-name="Miami Heat" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Eastern/Miami%20Heat.png?raw=true" group-title="NBA League Pass",Miami Heat
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633371.ts
+#EXTINF:-1 tvg-id="MilwaukeeBucks.nba" tvg-name="Milwaukee Bucks" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Eastern/Milwaukee%20Bucks.png?raw=true" group-title="NBA League Pass",Milwaukee Bucks
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633369.ts
+#EXTINF:-1 tvg-id="MinnesotaTimberwolves.nba" tvg-name="Minnesota Timberwolves" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Western/Minnesota%20Timberwolves.png?raw=true" group-title="NBA League Pass",Minnesota Timberwolves
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633367.ts
+#EXTINF:-1 tvg-id="NewOrleansPelicans.nba" tvg-name="New Orleans Pelicans" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Western/New%20Orleans%20Pelicans.png?raw=true" group-title="NBA League Pass",New Orleans Pelicans
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633365.ts
+#EXTINF:-1 tvg-id="NewYorkKnicks.nba" tvg-name="New York Knicks" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Eastern/New%20York%20Knicks.png?raw=true" group-title="NBA League Pass",New York Knicks
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633363.ts
+#EXTINF:-1 tvg-id="OklahomaCityThunder.nba" tvg-name="Oklahoma City Thunder" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Western/Oklahoma%20City%20Thunder.png?raw=true" group-title="NBA League Pass",Oklahoma City Thunder
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633361.ts
+#EXTINF:-1 tvg-id="OrlandoMagic.nba" tvg-name="Orlando Magic" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Eastern/Orlando%20Magic.png?raw=true" group-title="NBA League Pass",Orlando Magic
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633359.ts
+#EXTINF:-1 tvg-id="Philadelphia76ers.nba" tvg-name="Philadelphia 76ers" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Eastern/Philadelphia%2076ers.png?raw=true" group-title="NBA League Pass",Philadelphia 76ers
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633357.ts
+#EXTINF:-1 tvg-id="PhoenixSuns.nba" tvg-name="Phoenix Suns" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Western/Phoenix%20Suns.png?raw=true" group-title="NBA League Pass",Phoenix Suns
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633355.ts
+#EXTINF:-1 tvg-id="PortlandTrailBlazers.nba" tvg-name="Portland Trail Blazers" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Western/Portland%20Trail%20Blazers.png?raw=true" group-title="NBA League Pass",Portland Trail Blazers
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633353.ts
+#EXTINF:-1 tvg-id="SacramentoKings.nba" tvg-name="Sacramento Kings" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Western/Sacramento%20Kings.png?raw=true" group-title="NBA League Pass",Sacramento Kings
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633351.ts
+#EXTINF:-1 tvg-id="SanAntonioSpurs.nba" tvg-name="San Antonio Spurs" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Western/San%20Antonio%20Spurs.png?raw=true" group-title="NBA League Pass",San Antonio Spurs
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633349.ts
+#EXTINF:-1 tvg-id="TorontoRaptors.nba" tvg-name="Toronto Raptors" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Eastern/Toronto%20Raptors.png?raw=true" group-title="NBA League Pass",Toronto Raptors
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633347.ts
+#EXTINF:-1 tvg-id="UtahJazz.nba" tvg-name="Utah Jazz" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Western/Utah%20Jazz.png?raw=true" group-title="NBA League Pass",Utah Jazz
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633345.ts
+#EXTINF:-1 tvg-id="WashingtonWizards.nba" tvg-name="Washington Wizards" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Eastern/Washington%20Wizards.png?raw=true" group-title="NBA League Pass",Washington Wizards
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/633343.ts
+#EXTINF:-1 tvg-id="name:replayinfo" tvg-name="Replay Info" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Finseinc.com%2Fwp-content%2Fuploads%2F2024%2F10%2FNBA-Replay-Transparent-White.png&f=1&nofb=1&ipt=571d41b33e931cf19e1808d52c35a9e23f299368101085c55e35dcd272e6c02e" group-title="NBA League Pass",Replay Info
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/595600.ts
+#EXTINF:-1 tvg-id="mlbnetwork.us" tvg-name="MLB Network 1080p30" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Network%20HD.png?raw=true" group-title="MLB.tv",MLB Network 1080p30
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904226.ts
+#EXTINF:-1 tvg-id="ArizonaDiamondbacks.mlb" tvg-name="Arizona Diamondbacks" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/National/Arizona%20Diamondbacks.png?raw=true" group-title="MLB.tv",Arizona Diamondbacks
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904195.ts
+#EXTINF:-1 tvg-id="Athletics.mlb" tvg-name="Athletics" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.prepbaseballreport.com%2Fupload%2Fsite%2FDraft_HQ%2FMLB%2520Logos%2FNEW_Athletics1.png&f=1&nofb=1&ipt=7c0b8645ac1bd6343a8e9eb672a8aad31b6419e0e01b864c03e8965193c61564" group-title="MLB.tv",Athletics
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904214.ts
+#EXTINF:-1 tvg-id="AtlantaBraves.mlb" tvg-name="Atlanta Braves" tvg-logo="https://logo.m3uassets.com/mlbatlantabraves.png" group-title="MLB.tv",Atlanta Braves
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904196.ts
+#EXTINF:-1 tvg-id="BaltimoreOrioles.mlb" tvg-name="Baltimore Orioles" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/American/Baltimore%20Orioles.png?raw=true" group-title="MLB.tv",Baltimore Orioles
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904197.ts
+#EXTINF:-1 tvg-id="BostonRedSox.mlb" tvg-name="Boston Red Sox" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/American/Boston%20Red%20Sox.png?raw=true" group-title="MLB.tv",Boston Red Sox
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904198.ts
+#EXTINF:-1 tvg-id="ChicagoCubs.mlb" tvg-name="Chicago Cubs" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/National/Chicago%20Cubs.png?raw=true" group-title="MLB.tv",Chicago Cubs
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904199.ts
+#EXTINF:-1 tvg-id="ChicagoWhiteSox.mlb" tvg-name="Chicago White Sox" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/American/Chicago%20White%20Sox.png?raw=true" group-title="MLB.tv",Chicago White Sox
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904200.ts
+#EXTINF:-1 tvg-id="CincinnatiReds.mlb" tvg-name="Cincinnati Reds" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/National/Cincinnati%20Reds.png?raw=true" group-title="MLB.tv",Cincinnati Reds
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904201.ts
+#EXTINF:-1 tvg-id="ClevelandGuardians.mlb" tvg-name="Cleveland Guardians" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/American/Cleveland%20Guardians.png?raw=true" group-title="MLB.tv",Cleveland Guardians
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904202.ts
+#EXTINF:-1 tvg-id="ColoradoRockies.mlb" tvg-name="Colorado Rockies" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/National/Colorado%20Rockies.png?raw=true" group-title="MLB.tv",Colorado Rockies
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904203.ts
+#EXTINF:-1 tvg-id="DetroitTigers.mlb" tvg-name="Detroit Tigers" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/American/Detroit%20Tigers.png?raw=true" group-title="MLB.tv",Detroit Tigers
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904204.ts
+#EXTINF:-1 tvg-id="HoustonAstros.mlb" tvg-name="Houston Astros" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/American/Houston%20Astros.png?raw=true" group-title="MLB.tv",Houston Astros
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904205.ts
+#EXTINF:-1 tvg-id="KansasCityRoyals.mlb" tvg-name="Kansas City Royals" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/American/Kansas%20City%20Royals.png?raw=true" group-title="MLB.tv",Kansas City Royals
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904206.ts
+#EXTINF:-1 tvg-id="LosAngelesAngels.mlb" tvg-name="Los Angeles Angels" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/American/Los%20Angeles%20Angels.png?raw=true" group-title="MLB.tv",Los Angeles Angels
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904207.ts
+#EXTINF:-1 tvg-id="LosAngelesDodgers.mlb" tvg-name="Los Angeles Dodgers" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/National/Los%20Angeles%20Dodgers.png?raw=true" group-title="MLB.tv",Los Angeles Dodgers
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904208.ts
+#EXTINF:-1 tvg-id="MiamiMarlins.mlb" tvg-name="Miami Marlins" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/National/Miami%20Marlins.png?raw=true" group-title="MLB.tv",Miami Marlins
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904209.ts
+#EXTINF:-1 tvg-id="MilwaukeeBrewers.mlb" tvg-name="Milwaukee Brewers" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/National/Milwaukee%20Brewers.png?raw=true" group-title="MLB.tv",Milwaukee Brewers
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904210.ts
+#EXTINF:-1 tvg-id="MinnesotaTwins.mlb" tvg-name="Minnesota Twins" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/American/Minnesota%20Twins.png?raw=true" group-title="MLB.tv",Minnesota Twins
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904211.ts
+#EXTINF:-1 tvg-id="NewYorkMets.mlb" tvg-name="New York Mets" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/National/New%20York%20Mets.png?raw=true" group-title="MLB.tv",New York Mets
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904212.ts
+#EXTINF:-1 tvg-id="NewYorkYankees.mlb" tvg-name="New York Yankees" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/American/New%20York%20Yankees.png?raw=true" group-title="MLB.tv",New York Yankees
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904213.ts
+#EXTINF:-1 tvg-id="PhiladelphiaPhillies.mlb" tvg-name="Philadelphia Phillies" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/National/Philadelphia%20Phillies.png?raw=true" group-title="MLB.tv",Philadelphia Phillies
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904215.ts
+#EXTINF:-1 tvg-id="PittsburghPirates.mlb" tvg-name="Pittsburgh Pirates" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/National/Pittsburgh%20Pirates.png?raw=true" group-title="MLB.tv",Pittsburgh Pirates
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904216.ts
+#EXTINF:-1 tvg-id="SanDiegoPadres.mlb" tvg-name="San Diego Padres" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.pngmart.com%2Ffiles%2F23%2FSan-Diego-Padres-Logo-PNG-Pic.png&f=1&nofb=1&ipt=f07a285df899c0d0a9167842147d5225566fd8b5e638bf881fb85022c347d19d" group-title="MLB.tv",San Diego Padres
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904217.ts
+#EXTINF:-1 tvg-id="SanFranciscoGiants.mlb" tvg-name="San Francisco Giants" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/National/San%20Francisco%20Giants.png?raw=true" group-title="MLB.tv",San Francisco Giants
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904218.ts
+#EXTINF:-1 tvg-id="SeattleMariners.mlb" tvg-name="Seattle Mariners" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/American/Seattle%20Mariners.png?raw=true" group-title="MLB.tv",Seattle Mariners
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904219.ts
+#EXTINF:-1 tvg-id="StLouisCardinals.mlb" tvg-name="St. Louis Cardinals" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/National/St.%20Louis%20Cardinals.png?raw=true" group-title="MLB.tv",St. Louis Cardinals
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904220.ts
+#EXTINF:-1 tvg-id="TampaBayRays.mlb" tvg-name="Tampa Bay Rays" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/American/Tampa%20Bay%20Rays.png?raw=true" group-title="MLB.tv",Tampa Bay Rays
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904221.ts
+#EXTINF:-1 tvg-id="TexasRangers.mlb" tvg-name="Texas Rangers" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/American/Texas%20Rangers.png?raw=true" group-title="MLB.tv",Texas Rangers
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904222.ts
+#EXTINF:-1 tvg-id="TorontoBlueJays.mlb" tvg-name="Toronto Blue Jays" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/American/Toronto%20Blue%20Jays.png?raw=true" group-title="MLB.tv",Toronto Blue Jays
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904223.ts
+#EXTINF:-1 tvg-id="WashingtonNationals.mlb" tvg-name="Washington Nationals" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/National/Washington%20Nationals.png?raw=true" group-title="MLB.tv",Washington Nationals
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1904224.ts
+#EXTINF:-1 tvg-id="nhlnetwork.us" tvg-name="NHL Network (Backup)" tvg-logo="https://logo.m3uassets.com/nhlnetwork.png" group-title="NHL Center Ice",NHL Network (Backup)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1568686.ts
+#EXTINF:-1 tvg-id="nhlalternate.us" tvg-name="NHL Alternate" tvg-logo="https://logo.m3uassets.com/nhlnetwork.png" group-title="NHL Center Ice",NHL Alternate
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604332.ts
+#EXTINF:-1 tvg-id="AnaheimDucks.nhl" tvg-name="Anaheim Ducks" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Western/Anaheim%20Ducks.png?raw=true" group-title="NHL Center Ice",Anaheim Ducks
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604293.ts
+#EXTINF:-1 tvg-id="BostonBruins.nhl" tvg-name="Boston Bruins" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Eastern/Boston%20Bruins.png?raw=true" group-title="NHL Center Ice",Boston Bruins
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604291.ts
+#EXTINF:-1 tvg-id="BuffaloSabres.nhl" tvg-name="Buffalo Sabres" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Eastern/Buffalo%20Sabres.png?raw=true" group-title="NHL Center Ice",Buffalo Sabres
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604290.ts
+#EXTINF:-1 tvg-id="CalgaryFlames.nhl" tvg-name="Calgary Flames" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Western/Calgary%20Flames.png?raw=true" group-title="NHL Center Ice",Calgary Flames
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604289.ts
+#EXTINF:-1 tvg-id="CarolinaHurricanes.nhl" tvg-name="Carolina Hurricanes" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Eastern/Carolina%20Hurricanes.png?raw=true" group-title="NHL Center Ice",Carolina Hurricanes
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604288.ts
+#EXTINF:-1 tvg-id="ChicagoBlackhawks.nhl" tvg-name="Chicago Blackhawks" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Western/Chicago%20Blackhawks.png?raw=true" group-title="NHL Center Ice",Chicago Blackhawks
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604287.ts
+#EXTINF:-1 tvg-id="ColoradoAvalanche.nhl" tvg-name="Colorado Avalanche" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Western/Colorado%20Avalanche.png?raw=true" group-title="NHL Center Ice",Colorado Avalanche
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604286.ts
+#EXTINF:-1 tvg-id="ColumbusBlueJackets.nhl" tvg-name="Columbus Blue Jackets" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Eastern/Columbus%20Blue%20Jackets.png?raw=true" group-title="NHL Center Ice",Columbus Blue Jackets
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604285.ts
+#EXTINF:-1 tvg-id="DallasStars.nhl" tvg-name="Dallas Stars" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Western/Dallas%20Stars.png?raw=true" group-title="NHL Center Ice",Dallas Stars
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604284.ts
+#EXTINF:-1 tvg-id="DetroitRedWings.nhl" tvg-name="Detroit Red Wings" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Eastern/Detroit%20Red%20Wings.png?raw=true" group-title="NHL Center Ice",Detroit Red Wings
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604283.ts
+#EXTINF:-1 tvg-id="EdmontonOilers.nhl" tvg-name="Edmonton Oilers" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Western/Edmonton%20Oilers.png?raw=true" group-title="NHL Center Ice",Edmonton Oilers
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604282.ts
+#EXTINF:-1 tvg-id="FloridaPanthers.nhl" tvg-name="Florida Panthers" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Eastern/Florida%20Panthers.png?raw=true" group-title="NHL Center Ice",Florida Panthers
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604281.ts
+#EXTINF:-1 tvg-id="LosAngelesKings.nhl" tvg-name="Los Angeles Kings" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Western/Los%20Angeles%20Kings.png?raw=true" group-title="NHL Center Ice",Los Angeles Kings
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604280.ts
+#EXTINF:-1 tvg-id="MinnesotaWild.nhl" tvg-name="Minnesota Wild" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Western/Minnesota%20Wild.png?raw=true" group-title="NHL Center Ice",Minnesota Wild
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604279.ts
+#EXTINF:-1 tvg-id="MontrealCanadiens.nhl" tvg-name="Montreal Canadiens" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Eastern/Montreal%20Canadiens.png?raw=true" group-title="NHL Center Ice",Montreal Canadiens
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604278.ts
+#EXTINF:-1 tvg-id="NashvillePredators.nhl" tvg-name="Nashville Predators" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Western/Nashville%20Predators.png?raw=true" group-title="NHL Center Ice",Nashville Predators
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604277.ts
+#EXTINF:-1 tvg-id="NewJerseyDevils.nhl" tvg-name="New Jersey Devils" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Eastern/New%20Jersey%20Devils.png?raw=true" group-title="NHL Center Ice",New Jersey Devils
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604276.ts
+#EXTINF:-1 tvg-id="NewYorkIslanders.nhl" tvg-name="New York Islanders" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Eastern/New%20York%20Islanders.png?raw=true" group-title="NHL Center Ice",New York Islanders
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604275.ts
+#EXTINF:-1 tvg-id="NewYorkRangers.nhl" tvg-name="New York Rangers" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Eastern/New%20York%20Rangers.png?raw=true" group-title="NHL Center Ice",New York Rangers
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604274.ts
+#EXTINF:-1 tvg-id="OttawaSenators.nhl" tvg-name="Ottawa Senators" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Eastern/Ottawa%20Senators.png?raw=true" group-title="NHL Center Ice",Ottawa Senators
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604273.ts
+#EXTINF:-1 tvg-id="PhiladelphiaFlyers.nhl" tvg-name="Philadelphia Flyers" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Eastern/Philadelphia%20Flyers.png?raw=true" group-title="NHL Center Ice",Philadelphia Flyers
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604272.ts
+#EXTINF:-1 tvg-id="PittsburghPenguins.nhl" tvg-name="Pittsburgh Penguins" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Eastern/Pittsburgh%20Penguins.png?raw=true" group-title="NHL Center Ice",Pittsburgh Penguins
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604271.ts
+#EXTINF:-1 tvg-id="SanJoseSharks.nhl" tvg-name="San Jose Sharks" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Western/San%20Jose%20Sharks.png?raw=true" group-title="NHL Center Ice",San Jose Sharks
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604270.ts
+#EXTINF:-1 tvg-id="StLouisBlues.nhl" tvg-name="St. Louis Blues" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Western/St.%20Louis%20Blues.png?raw=true" group-title="NHL Center Ice",St. Louis Blues
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604269.ts
+#EXTINF:-1 tvg-id="TampaBayLightning.nhl" tvg-name="Tampa Bay Lightning" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Eastern/Tampa%20Bay%20Lightning.png?raw=true" group-title="NHL Center Ice",Tampa Bay Lightning
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604268.ts
+#EXTINF:-1 tvg-id="TorontoMapleLeafs.nhl" tvg-name="Toronto Maple Leafs" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Eastern/Toronto%20Maple%20Leafs.png?raw=true" group-title="NHL Center Ice",Toronto Maple Leafs
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604267.ts
+#EXTINF:-1 tvg-id="VancouverCanucks.nhl" tvg-name="Vancouver Canucks" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Western/Vancouver%20Canucks.png?raw=true" group-title="NHL Center Ice",Vancouver Canucks
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604266.ts
+#EXTINF:-1 tvg-id="VegasGoldenKnights.nhl" tvg-name="Vegas Golden Knights" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Western/Vegas%20Golden%20Knights.png?raw=true" group-title="NHL Center Ice",Vegas Golden Knights
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604265.ts
+#EXTINF:-1 tvg-id="WashingtonCapitals.nhl" tvg-name="Washington Capitals" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Eastern/Washington%20Capitals.png?raw=true" group-title="NHL Center Ice",Washington Capitals
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604264.ts
+#EXTINF:-1 tvg-id="WinnipegJets.nhl" tvg-name="Winnipeg Jets" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NHL%20Teams/Western/Winnipeg%20Jets.png?raw=true" group-title="NHL Center Ice",Winnipeg Jets
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604263.ts
+#EXTINF:-1 tvg-id="local.gr" tvg-name="FBS Games" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.ncaa.com%2Fmodules%2Fcustom%2Fcasablanca_core%2Fimg%2Fsportbanners%2Ffootball.png&f=1&nofb=1&ipt=6e8bb507f63c0893152b6450e8d973374c9cb46e86c9c478c65eb09f60901b37&ipo=images" group-title="College Football",FBS Games
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/604927.ts
+#EXTINF:-1 tvg-id="name:emersonquinnipiac" tvg-name="Emerson @ Quinnipiac" tvg-logo="https://game-thumbs.swvn.io/mens-college-basketball/EmersonLions/QuinnipiacBobcats/logo.png?style=1&amp;logo=true&amp;fallback=false" group-title="College Basketball",Emerson @ Quinnipiac
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1858144.ts
+#EXTINF:-1 tvg-id="name:depaulpurdue" tvg-name="DePaul @ Purdue" tvg-logo="https://game-thumbs.swvn.io/mens-college-basketball/DePaulBlueDemons/PurdueBoilermakers/logo.png?style=1&amp;logo=true&amp;fallback=false" group-title="College Basketball",DePaul @ Purdue
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1912574.ts
+#EXTINF:-1 tvg-id="name:highpointduquesne" tvg-name="High Point @ Duquesne" tvg-logo="https://game-thumbs.swvn.io/mens-college-basketball/HighPointPanthers/DuquesneDukes/logo.png?style=1&amp;logo=true&amp;fallback=false" group-title="College Basketball",High Point @ Duquesne
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1661573.ts
+#EXTINF:-1 tvg-id="name:charlestonutep" tvg-name="Charleston @ UTEP" tvg-logo="https://game-thumbs.swvn.io/mens-college-basketball/CharlestonCougars/UTEPMiners/logo.png?style=1&amp;logo=true&amp;fallback=false" group-title="College Basketball",Charleston @ UTEP
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1661568.ts
+#EXTINF:-1 tvg-id="CBSSportsNetwork.us" tvg-name="Grand Canyon @ Saint Louis" tvg-logo="https://game-thumbs.swvn.io/mens-college-basketball/GrandCanyonLopes/SaintLouisBillikens/logo.png?style=1&amp;logo=true&amp;fallback=false" group-title="College Basketball",Grand Canyon @ Saint Louis
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/2162087.ts
+#EXTINF:-1 tvg-id="dsx-dummy-f1" tvg-name="Next Race: Qatar (Nov 29)" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/f1.png" group-title="Live PPV & Events",Next Race: Qatar (Nov 29)
+http://wavetv-host-required.invalid/live/__wavetv_login_required__/__wavetv_login_required__/1899393.ts

@@ -1,0 +1,13 @@
+local.properties
+*.jks
+*.keystore
+*.token
+*.apk
+.gradle/
+.kotlin/
+build/
+app/build/
+.idea/
+releases/
+*.hprof
+.DS_Store

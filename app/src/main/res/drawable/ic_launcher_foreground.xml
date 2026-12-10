@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Red rounded pill badge -->
+    <path
+        android:fillColor="#FF0033"
+        android:pathData="M24,36 C24,30.48 28.48,26 34,26 L74,26 C79.52,26 84,30.48 84,36 L84,72 C84,77.52 79.52,82 74,82 L34,82 C28.48,82 24,77.52 24,72 Z" />
+    <!-- Crisp white play triangle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,41 L43,67 L65,54 Z" />
+    <!-- Subtle live wave arcs -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M68,43 Q74,54 68,65"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M74,38 Q82,54 74,70"
+        android:strokeWidth="2.6"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeLineCap="round" />
+</vector>

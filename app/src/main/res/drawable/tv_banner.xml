@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <!-- Dark YouTube TV canvas -->
+    <path
+        android:fillColor="#0F0F0F"
+        android:pathData="M0,0h320v180h-320z" />
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M0,0 L320,0 L320,108 Q160,136 0,92 Z" />
+    <!-- Red rounded play-wave emblem -->
+    <path
+        android:fillColor="#FF0033"
+        android:pathData="M48,54 C48,47.37 53.37,42 60,42 L116,42 C122.63,42 128,47.37 128,54 L128,126 C128,132.63 122.63,138 116,138 L60,138 C53.37,138 48,132.63 48,126 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M71,67 L71,113 L103,90 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M107,74 Q116,90 107,106"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M115,66 Q126,90 115,114"
+        android:strokeWidth="3.2"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeLineCap="round" />
+    <!-- Geometric WaveTV wordmark -->
+    <!-- W -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M148,72 L156,104 L164,80 L172,104 L180,72"
+        android:strokeWidth="5.2"
+        android:strokeColor="#F1F1F1"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- A -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M188,104 L198,74 L208,104 M191,95 L205,95"
+        android:strokeWidth="4.6"
+        android:strokeColor="#F1F1F1"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- V -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M214,74 L224,104 L234,74"
+        android:strokeWidth="4.6"
+        android:strokeColor="#F1F1F1"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- E -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M256,74 L242,74 L242,104 L256,104 M242,89 L253,89"
+        android:strokeWidth="4.6"
+        android:strokeColor="#F1F1F1"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- TV badge -->
+    <path
+        android:fillColor="#FF0033"
+        android:pathData="M262,72 L292,72 C294.2,72 296,73.8 296,76 L296,102 C296,104.2 294.2,106 292,106 L262,106 C259.8,106 258,104.2 258,102 L258,76 C258,73.8 259.8,72 262,72 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M264,81 L276,81 M270,81 L270,98 M280,81 L285,98 L290,81"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

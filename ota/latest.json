@@ -1,0 +1,10 @@
+{
+  "track": "public",
+  "versionCode": 44,
+  "versionName": "1.20.13",
+  "apkUrl": "https://github.com/Mrnapoleon/wavetv/releases/download/v1.20.13/WaveTV-v1.20.13.apk",
+  "sha256": "24acbf8dc5a81a39d3a7c19763a4335f121d55fe37ce52a3b3c3b659f46cd84b",
+  "sizeBytes": 21461119,
+  "releaseNotes": "Open-source WaveTV v1.20.13 release: generic Xtream/M3U provider support, credential-free curated channel lineup, Sports Hub (with 8K Exclusive priority feed matching), Live Timeshift buffer, optional LAN/Drive DVR support, and GitHub Releases OTA updates.",
+  "publishedAt": "2026-12-10T22:10:56Z"
+}
